@@ -21255,5 +21255,53 @@
     "earliest_record": "The underlying fire is a documented historical event dated 13 September 1561; Historic Environment Scotland states there is no written record of the servant or her premonition predating the oral tradition.",
     "period": "The fire that anchors the legend is dated to 13 September 1561, during Mary, Queen of Scots' occupation of Stirling Castle.",
     "period_slug": "tudor-britain"
+  },
+  {
+    "name": "The Red Caps of Beelsby",
+    "lat": 53.5,
+    "lng": -0.189,
+    "category": "fairy",
+    "region": "Beelsby, Lincolnshire, England",
+    "summary": "In a field beside Beelsby, on the Lincolnshire Wolds, a treasure was said to lie buried. At times two little men in red caps could be seen there, intently digging for it. A writer of 1883 likened them to Irish leprechauns.",
+    "detail": "Beelsby lies on the northern Wolds, south west of Grimsby. The Rev. M. G. Watkins, writing in In the Country (1883), said that in a field next to the village lingered \"one of the few legends of this prosaic district\". A treasure was supposed to be hidden in the ground there, and at times two little men wearing red caps could be seen intently digging for it. Watkins likened them to the Irish leprechaun, the solitary fairy shoemaker with a hidden crock of gold. Eliza Gutch and Mabel Peacock reprinted his note in the Lincolnshire volume of County Folk-Lore in 1908.\n\nThat note is the whole record. It does not name the field, say how old the story was, or tell what happened to anyone who came near the diggers. The same volume records a treasure on Spittal Hill at Freiston that some said was watched over by a hobgoblin in the shape of a small rough horse. At Beelsby the little men dig for the hoard themselves.",
+    "source": "https://archive.org/details/countyfolklore05folkuoft",
+    "date_added": "2026-12-13",
+    "tags": [
+      "treasure",
+      "red",
+      "england",
+      "lincolnshire"
+    ],
+    "earliest_record": "The Rev. M. G. Watkins, In the Country (1883), p. 203, reprinted in Gutch and Peacock, County Folk-Lore vol. V, Lincolnshire (1908)",
+    "period": "Recorded by 1883. The tradition itself is undated",
+    "origin_type": "oral-tradition",
+    "dating_confidence": "low"
+  },
+  {
+    "name": "The Holy Wells of Barnetby le Wold",
+    "lat": 53.5747,
+    "lng": -0.4034,
+    "category": "location",
+    "region": "Barnetby le Wold, Lincolnshire, England",
+    "summary": "Parents at Barnetby le Wold put water from the Holy Wells, a spring by St Mary's church, on their children's diseased eyes. A writer in 1890 knew of no other spring in the parish used this way.",
+    "detail": "Near the parish church of St Mary at Barnetby le Wold rose a spring called the Holy Wells.\n\nJohn George Hall, writing in his Notices of Lincolnshire in 1890, said he had known people go to the spring and apply its water to the diseased eyes of children. Other springs in the parish lay in much the same kind of place, and nobody took a sick child to any of them. Gutch and Peacock reprinted his note in the Lincolnshire volume of County Folk-Lore in 1908.\n\nThat is the whole of the record. No saint is named, no founding story survives, and nothing explains why this spring and not its neighbours carried the cure. The same volume names eye cures at six Lincolnshire springs, Barnetby among them, more than any other complaint.",
+    "source": "https://archive.org/details/countyfolklore05folkuoft",
+    "sources": [
+      "https://archive.org/details/countyfolklore05folkuoft",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1103677"
+    ],
+    "date_added": "2026-12-13",
+    "tags": [
+      "well",
+      "spring",
+      "healing",
+      "church",
+      "england",
+      "lincolnshire"
+    ],
+    "earliest_record": "John George Hall, Notices of Lincolnshire (Hull, 1890), p. 61, reprinted in Gutch and Peacock, County Folk-Lore vol. V, Lincolnshire (1908)",
+    "period": "Recorded as a living custom in 1890. How much older it is cannot be said",
+    "origin_type": "oral-tradition",
+    "dating_confidence": "medium"
   }
 ]

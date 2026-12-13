@@ -5643,29 +5643,31 @@
   },
   {
     "name": "Mersey Mermaid",
-    "lat": 53.4,
-    "lng": -3,
+    "lat": 53.4425,
+    "lng": -3.0427,
     "category": "water",
-    "region": "Merseyside",
-    "summary": "A mermaid sighted in the Mersey estuary and along the Lancashire and Cheshire coast. Her appearance traditionally foretold storms, floods, or disaster for the port towns along the river, a warning from the deep that sailors had learned to heed.",
-    "source": "https://en.wikipedia.org/wiki/Mermaid",
+    "region": "New Brighton, Wirral, Merseyside",
+    "summary": "Mermaids were said to sit on the rocks off the north Wirral shore, between Leasowe and New Brighton, combing their hair and singing. One gave a young sailor, John Robinson, her ring. Five days later he was dead.",
+    "source": "https://www.english-heritage.org.uk/visit/whats-on/folktale-creature-trails/the-black-rock-mermaid/",
     "date_added": "2026-06-03",
     "tags": [
-      "river",
       "sea",
       "coast",
-      "prophecy",
+      "love",
       "england",
-      "merseyside"
+      "merseyside",
+      "wirral"
     ],
-    "detail": "The Mersey Mermaid belongs to the folklore of the Lancashire and Wirral shores about the mouth of the River Mersey, where mermaids were long said to rise from the tide to lure sailors and fishermen. In the best-remembered form of the tale a young fisherman meets a mermaid on the rocks; she offers him the wealth of the sea, sunken treasure and good catches, in return for his love, but he scorns or betrays her, and her gift curdles into a curse that draws him at last beneath the waves.\n\nLike mermaid legends all around the British coast, the story wraps a clear warning in romance: the sea is beautiful and generous but never to be trusted, and the man who takes its gifts lightly pays with his life.\n\nThe legend still has a public face on the Wirral shore. The New Brighton Mermaid Trail draws on this same eighteenth-century tradition, known locally as the Black Rock Mermaid, and sets six mermaid statues, sculpted by the local artist Barry Canning-Eaton and decorated by area schools, along the promenade; the storyteller Cathy Roberts retold the legend for the information boards that accompany them, keeping the estuary's old warning about the sea's beauty and danger in plain sight for anyone walking the front today.",
-    "period": "The New Brighton Mermaid Trail is described as 'based on an eighteenth-century local tradition', but no specific 18th-century source or text has been independently confirmed",
+    "detail": "The mermaid of the Mersey mouth is usually called the Black Rock Mermaid, after the rocks where she was said to sit. Retellings place her along the north Wirral shore, from Leasowe Castle to the rocks off New Brighton, and say she came at midnight on a full tide to comb her hair and sing on the boulders near the shore.\n\nThe best-known version concerns a young sailor called John Robinson. In one telling he finds her on Black Rock as he sails past, invites her into his boat against his mother's warnings and talks with her for a long time, until she dives back into the sea and leaves him her ring as a keepsake. In another his ship's crew have all been lost, and she gives him a golden ring, brings him safely to shore and promises to come back in five days. Both end with John Robinson dead five days later, and one says he died of a broken heart.\n\nNeither version gives a date or names an older source. Big Issue North's 2019 map of British mermaids, compiled by the Liverpool medievalist Sarah Peverley, says sightings on this coast go back to the seventeenth century, but cites nothing for it. The story is now best known on the New Brighton promenade, where a trail of mermaid statues takes its inspiration from the Black Rock Mermaid, and English Heritage retells the young sailor's encounter in its folktale creature trails.",
+    "period": "Known from twenty-first-century retellings. Sightings are claimed back to the seventeenth century, without a cited source",
     "origin_type": "oral-tradition",
     "dating_confidence": "low",
     "sources": [
-      "https://en.wikipedia.org/wiki/Mermaid",
-      "https://www.english-heritage.org.uk/visit/whats-on/folktale-creature-trails/the-black-rock-mermaid/"
-    ]
+      "https://www.english-heritage.org.uk/visit/whats-on/folktale-creature-trails/the-black-rock-mermaid/",
+      "https://www.bigissuenorth.com/features/2019/04/mermaids-and-where-to-find-them/",
+      "https://archmdmag.com/leasowe-castle-and-the-legend-of-the-mermaid/"
+    ],
+    "earliest_record": "Big Issue North, 'Mermaids and where to find them' (April 2019), on a map compiled by Sarah Peverley, gives the John Robinson story and says sightings go back to the seventeenth century"
   },
   {
     "name": "Thanet Sea Monster",

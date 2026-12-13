@@ -67,6 +67,7 @@
   <url><loc>https://folklorefinder.uk/legends/region/fife</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/cambridgeshire</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/cumbria</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/wirral</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-kilkenny</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/edinburgh</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/perthshire</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -78,13 +79,12 @@
   <url><loc>https://folklorefinder.uk/legends/region/county-roscommon</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/durham</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-armagh</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/wirral</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/black-dogs</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/arthurian-britain</loc><lastmod>2026-09-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/arthurian-britain-2</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/haunted-churches</loc><lastmod>2026-09-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea-2</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea-2</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea-3</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/cursed-places</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/cursed-places-2</loc><lastmod>2026-08-27</lastmod><priority>0.6</priority></url>
@@ -2685,11 +2685,11 @@
     <image:title>A dark-haired river spirit in the water hauling a church bell toward the bank of the River Lugg at dusk</image:title>
     <image:caption>A visual interpretation of the Mermaid of Marden drawing the church bell back into the river</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/mersey-mermaid</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/mersey-mermaid</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/mersey-mermaid-hero.jpg</image:loc>
     <image:title>A dark-haired mermaid watching an approaching storm from tidal rocks in the Mersey estuary</image:title>
-    <image:caption>A visual interpretation of the Mersey Mermaid as a warning from the deep</image:caption>
+    <image:caption>A visual interpretation of the Black Rock Mermaid off the Wirral shore</image:caption>
   </image:image></url>
   <url><loc>https://folklorefinder.uk/legends/metheringham-lass</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
   <image:image>

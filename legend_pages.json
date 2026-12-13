@@ -10306,6 +10306,40 @@
         "Setting": "Stirling, Scotland"
       },
       "seo_title": "The Green Lady of Stirling Castle · Folklore Finder"
+    },
+    "The Red Caps of Beelsby": {
+      "priority": 584,
+      "image": "legend-images/the-red-caps-of-beelsby-hero.jpg",
+      "alt": "Two small bearded men in red woollen caps and ragged brown clothes kneel at a pit in a chalky stubble field, one digging with a short spade, beside a hawthorn hedge with village cottages in the distance",
+      "caption": "A visual interpretation of The Red Caps of Beelsby",
+      "map_title": "Beelsby, Lincolnshire, England",
+      "section_heading": "The diggers in the field by Beelsby",
+      "pullquote": "At times two little men in red caps could be seen there, intently digging for it.",
+      "editorial": "",
+      "editorial_by": "",
+      "facts": {
+        "Tradition": "Recorded by 1883. The tradition itself is undated",
+        "Type": "Fairy",
+        "Setting": "Beelsby, Lincolnshire, England"
+      },
+      "seo_title": "The Red Caps of Beelsby · Folklore Finder"
+    },
+    "The Holy Wells of Barnetby le Wold": {
+      "priority": 585,
+      "image": "legend-images/the-holy-wells-of-barnetby-le-wold-hero.jpg",
+      "alt": "A mother in a dark shawl and apron kneels by a small spring among mossy stones, bathing the closed eyes of a young child in a blue knitted shawl, with a stone church and churchyard in the mist behind",
+      "caption": "A visual interpretation of The Holy Wells of Barnetby le Wold",
+      "map_title": "Barnetby le Wold, Lincolnshire, England",
+      "section_heading": "The spring by the church",
+      "pullquote": "Other springs in the parish lay in much the same kind of place, and nobody took a sick child to any of them.",
+      "editorial": "",
+      "editorial_by": "",
+      "facts": {
+        "Tradition": "Recorded as a living custom in 1890. How much older it is cannot be said",
+        "Type": "Location",
+        "Setting": "Barnetby le Wold, Lincolnshire, England"
+      },
+      "seo_title": "The Holy Wells of Barnetby le Wold · Folklore Finder"
     }
   }
 }

@@ -3873,7 +3873,12 @@
     <image:title>A grassy Orkney mound with milk and ale offerings near a windswept stone farm</image:title>
     <image:caption>A visual interpretation of the Orkney legend</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/the-holy-wells-of-barnetby-le-wold</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/the-holy-wells-of-barnetby-le-wold</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
+  <image:image>
+    <image:loc>https://folklorefinder.uk/legend-images/the-holy-wells-of-barnetby-le-wold-hero.jpg</image:loc>
+    <image:title>A mother in a dark shawl and apron kneels by a small spring among mossy stones, bathing the closed eyes of a young child in a blue knitted shawl, with a stone church and churchyard in the mist behind</image:title>
+    <image:caption>A visual interpretation of The Holy Wells of Barnetby le Wold</image:caption>
+  </image:image></url>
   <url><loc>https://folklorefinder.uk/legends/the-hunt-of-slieve-gullion</loc><lastmod>2026-08-27</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/the-hunt-of-slieve-gullion-hero.jpg</image:loc>
@@ -3994,7 +3999,12 @@
     <image:title>A Yeoman Warder in Tower of London undress uniform kneels on the South Lawn feeding a raven, with more ravens scattered across the grass and the White Tower rising pale behind him under an overcast sky</image:title>
     <image:caption>A visual interpretation of The Ravens of the Tower of London</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/the-red-caps-of-beelsby</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/the-red-caps-of-beelsby</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
+  <image:image>
+    <image:loc>https://folklorefinder.uk/legend-images/the-red-caps-of-beelsby-hero.jpg</image:loc>
+    <image:title>Two small bearded men in red woollen caps and ragged brown clothes kneel at a pit in a chalky stubble field, one digging with a short spade, beside a hawthorn hedge with village cottages in the distance</image:title>
+    <image:caption>A visual interpretation of The Red Caps of Beelsby</image:caption>
+  </image:image></url>
   <url><loc>https://folklorefinder.uk/legends/the-screaming-skull-of-wardley-hall</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/the-screaming-skull-of-wardley-hall-hero.jpg</image:loc>

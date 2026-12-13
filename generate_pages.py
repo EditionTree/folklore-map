@@ -41,6 +41,9 @@ THEMATIC_TAGS = {
     # category-shaped tags that aren't place names — excluded so they don't
     # generate fake "region" pages (e.g. legends/region/fairy.html)
     "fairy", "hero", "giant", "origin", "border",
+    # 2026-12-13: "witch" reached the 4-entry threshold and briefly generated
+    # legends/region/witch.html. These are the non-place tags in use.
+    "witch", "witchcraft", "devil", "sun", "music",
 }
 
 

@@ -15,7 +15,7 @@
   <url><loc>https://folklorefinder.uk/legends/category/hero</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/fairy</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/beast</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/category/water</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/category/water</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/deity</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/dragon</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/pirate</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
@@ -23,13 +23,13 @@
   <url><loc>https://folklorefinder.uk/legends/region/england</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/scotland</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/ireland</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/wales</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/wales</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/northern-ireland</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/isle-of-man</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/channel-islands</loc><lastmod>2026-08-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/cornwall</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/lincolnshire</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/highland</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/highland</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/yorkshire</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/gwynedd</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/somerset</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
@@ -39,7 +39,7 @@
   <url><loc>https://folklorefinder.uk/legends/region/london</loc><lastmod>2026-09-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/northumberland</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/norfolk</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/county-sligo</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/county-sligo</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-antrim</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/devon</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/hampshire</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
@@ -49,7 +49,7 @@
   <url><loc>https://folklorefinder.uk/legends/region/suffolk</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/sussex</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/powys</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/lancashire</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/lancashire</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/ceredigion</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/oxfordshire</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/essex</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
@@ -61,15 +61,15 @@
   <url><loc>https://folklorefinder.uk/legends/region/warwickshire</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-meath</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/wiltshire</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/county-donegal</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/county-donegal</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/anglesey</loc><lastmod>2026-09-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/kent</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/fife</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/cambridgeshire</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/cumbria</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/county-kilkenny</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/county-kilkenny</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/edinburgh</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/perthshire</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/perthshire</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-fermanagh</loc><lastmod>2026-08-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/hebrides</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-wexford</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
@@ -86,7 +86,7 @@
   <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea-2</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/legends-of-the-sea-3</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/collection/cursed-places</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/collection/cursed-places</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/cursed-places-2</loc><lastmod>2026-08-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/standing-stones</loc><lastmod>2026-08-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/standing-stones-2</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
@@ -95,7 +95,7 @@
   <url><loc>https://folklorefinder.uk/legends/collection/holy-wells</loc><lastmod>2026-08-31</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/birth-of-albion</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collections</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/period/prehistoric-britain</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/period/prehistoric-britain</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/bronze-age</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/iron-age</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/roman-britain</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
@@ -103,7 +103,7 @@
   <url><loc>https://folklorefinder.uk/legends/period/early-medieval-britain</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/viking-age</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/norman-britain</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/period/medieval-britain</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/period/medieval-britain</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/tudor-britain</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/stuart-britain</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/period/georgian-britain</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -783,7 +783,7 @@
     <image:title>Cnut seated on a carved throne at the water&#x27;s edge with one hand raised as the tide washes over his boots, his courtiers watching from the shingle</image:title>
     <image:caption>A visual interpretation of Canute and the Tide</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/caoranach</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/caoranach</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/caoranach-hero.jpg</image:loc>
     <image:title>A cinematic aquatic folklore image of Caoranach, shown as the central water spirit, lake beast, sea creature, or drowned-place legend from Lough Derg, County Donegal</image:title>
@@ -801,7 +801,7 @@
     <image:title>The rocky summit of Carningli above the Pembrokeshire coast at radiant dawn</image:title>
     <image:caption>A visual interpretation of Carningli, the Rocky Summit of Angels</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/carricknagat-megalithic-tombs</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/carricknagat-megalithic-tombs</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/carricknagat-megalithic-tombs-hero.jpg</image:loc>
     <image:title>Two lichen-covered megalithic tombs in wet County Sligo pasture beneath a clearing sky</image:title>
@@ -1767,7 +1767,7 @@
     <image:title>A cinematic fae and spirit folklore image of Gwragedd Annwn, shown as the central fairy, spirit, or otherworldly presence from Llyn Barfog, Gwynedd, Wales</image:title>
     <image:caption>A visual interpretation of Gwragedd Annwn</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/gwy</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/gwy</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/gwy-hero.jpg</image:loc>
     <image:title>A cinematic folklore image of Gwy, shown as the central divine figure from Welsh Marches</image:title>
@@ -2535,7 +2535,7 @@
     <image:title>A misty Offaly plain divided by an ancient earthwork and marker stone at dawn</image:title>
     <image:caption>A visual interpretation of Mag Lena</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/maggie-wall</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/maggie-wall</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/maggie-wall-hero.jpg</image:loc>
     <image:title>A tall cairn and cross in a misty Perthshire field commemorating Maggie Wall</image:title>
@@ -2721,7 +2721,7 @@
     <image:title>Molly Downer standing outside a thatched cottage near Bembridge at winter dusk with the muddy lane falling away beside her</image:title>
     <image:caption>A visual interpretation of Molly Downer at Witches Hatch near Bembridge</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/morag-of-loch-morar</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/morag-of-loch-morar</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/morag-of-loch-morar-hero.jpg</image:loc>
     <image:title>A cinematic aquatic folklore image of Morag of Loch Morar, shown as the central water spirit, lake beast, sea creature, or drowned-place legend from Highland, Scotland</image:title>
@@ -2985,7 +2985,7 @@
     <image:title>A cinematic aquatic folklore image of Peg Powler, shown as the central water spirit, lake beast, sea creature, or drowned-place legend from River Tees, County Durham</image:title>
     <image:caption>A visual interpretation of Peg Powler</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/pendle-witches</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/pendle-witches</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/pendle-witches-hero.jpg</image:loc>
     <image:title>A group of accused Pendle women walking under guard across the Lancashire moor beneath Pendle Hill</image:title>
@@ -3009,7 +3009,7 @@
     <image:title>A peacock-bright winged serpent in the woods near Penllyne Castle as cattle scatter at dusk</image:title>
     <image:caption>A visual interpretation of the jewel-bright Penllyne serpents</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/petronilla-de-meath</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/petronilla-de-meath</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/petronilla-de-meath-hero.jpg</image:loc>
     <image:title>Petronilla de Meath standing in a medieval Kilkenny passage as officials gather nearby</image:title>

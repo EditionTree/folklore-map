@@ -1331,10 +1331,9 @@
     ],
     "detail": "Dando was a priest attached to the old priory church at St Germans in south-east Cornwall. He was well liked, being good-natured and easy on his parishioners' failings, but he loved food, drink and above all hunting, and as he grew older he rode his horses and hounds across fields and gardens with less and less care for who suffered. In time he hunted even on Sundays, with companions to keep him supplied with drink.\n\nOne Sunday the hunt ran long over the Erth estate, and when Dando called for drink there was none left. If none could be had on earth, he said, they had better go to hell for it. A well-dressed huntsman nobody had noticed came forward with a richly worked flask, saying it had been distilled in exactly that place, and Dando drank deep. When he saw the stranger helping himself to the morning's kill he tried to snatch the game back, fell from his horse, got up and swore he would follow it to hell before he gave it up. The stranger answered that he would, swung him up onto the saddle of his black horse and galloped downhill to the River Lynher, the hounds racing behind. Horse, riders and hounds plunged into the water in a burst of fire that set the river boiling for a moment, and then it ran on as before. Dando was never seen again.\n\nRobert Hunt collected the tale for his Popular Romances of the West of England (1865). In his telling the priest's dogs are still heard early on Sunday mornings, in full cry as if after game, and he linked them with Cheney's hounds and the Wish hounds of Dartmoor as versions of the same story, Cornwall's own share of the Wild Hunt. Hunt also wrote that frightened parishioners gave gifts to the church afterwards, among them a bishop's chair carved with Dando and his dogs, and he told doubters that the chair could still be seen in St Germans church.",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dando's_dogs",
-      "https://www.gutenberg.org/files/59033/59033-h/59033-h.htm"
+      "https://en.wikipedia.org/wiki/Dando's_dogs"
     ],
-    "earliest_record": "Robert Hunt, 'Popular Romances of the West of England' (Second Series, 1865).",
+    "earliest_record": "Robert Hunt, 'Popular Romances of the West of England' (First Series, 1865).",
     "period": "Recorded in the Victorian Cornish folklore revival; narrative setting is unspecified but implicitly pre-modern (a hunting parish priest)",
     "origin_type": "oral-tradition",
     "dating_confidence": "medium"
@@ -3082,18 +3081,17 @@
     "lng": -5.681,
     "category": "water",
     "region": "Highland, Scotland",
-    "summary": "A serpentine creature dwelling in Loch Morar, Britain's deepest freshwater loch. Unlike Nessie, Morag is traditionally considered an omen of death for the local Macdonald clan.",
+    "summary": "Mòrag is the creature of Loch Morar, the deepest freshwater loch in Britain. In 1969 two men said their boat struck her, and she sank only after an oar and a rifle shot.",
     "source": "https://en.wikipedia.org/wiki/Morag_(lake_monster)",
     "date_added": "2026-06-03",
     "tags": [
       "lake",
-      "death-omen",
       "scotland",
       "highland"
     ],
-    "detail": "Morag is the monster, or water-spirit, of Loch Morar in the western Highlands, the deepest loch in Britain, and the southern sister, as it were, of the more famous beast of Loch Ness. Her Gaelic name, Mhorag, ties her to the loch itself, and reports describe her in much the same terms as other Highland loch-monsters: a large, dark, serpentine creature, sometimes seen with humps breaking the surface or a small head raised on a long neck above the black water of the deep loch.\n\nBut in the older tradition Morag was far more than a curiosity to be photographed. Among the local families, and the MacDonalds in particular, her appearance was dreaded as a death-omen: to see Morag was to know that a death was coming to the clan, the creature rising from the depths as a herald of mortality in the manner of a banshee rather than as a mere animal. This gave the Loch Morar monster a solemn, fateful quality quite different from the holiday spectacle of Nessie.\n\nMorag entered the wider monster-hunting record through a celebrated incident in 1969, when two local men reported that their motorboat struck, or was struck by, a large creature on the loch one evening; alarmed, one beat at it with an oar while the other fired a rifle, and the thing sank away into the deep. The encounter, widely reported, fixed Morag among the sea- and loch-monsters of cryptozoology, but in her native tradition she remains above all the dark spirit of the deepest loch, whose surfacing foretells a death.",
+    "detail": "Loch Morar, in the western Highlands, goes down more than 300 metres, deeper than any other body of fresh water in Britain, and its monster takes her name from the loch: Mòrag is a play on Morar. Reports of her go back to 1887. Witnesses describe the usual shape of a Highland loch-beast, a large dark body breaking the surface in humps, sometimes with a small head raised clear of the water. By 1981 the count of reported sightings had reached 34, sixteen of them with more than one witness.\n\nThe best-known encounter came in August 1969. Duncan McDonell and William Simpson said their motorboat struck something in the loch and that it came at them. McDonell beat it off with an oar, Simpson fired a rifle, and the creature sank slowly out of sight. They described it as brown and rough-skinned, 25 to 30 feet long, with three humps standing about eighteen inches above the water and a head about a foot across. The story was widely reported, and Campbell and Solomon's book The Search for Morag (1972) put the loch on the monster-hunter's map beside Loch Ness.\n\nSome modern retellings make Morag a death-warning to the MacDonalds of Morar, but no written source for that belief has been found. The district does have a MacDonald death omen, and it is a dog. The Grey Dog of Meoble, a huge grey deerhound, is said to appear before a death among the Macdonalds of South Morar. In the story, Dugald MacDonald came home from the Peninsular War, swam out to an island where his deerhound had whelped, and was killed by the pups. The hound kept watch at his grave until she died there, and her ghost later appeared to his brother shortly before his own death. Father Allan McDonald of Eriskay wrote the tale down in 1896, and one version puts the island in Loch Morar itself.",
     "origin_date": "1969 (the documented motorboat encounter)",
-    "period": "The MacDonald clan's death-omen tradition is of unknown but presumably older oral currency; 1969 is the only precisely dated incident found, as it is for the separate 'Loch Morar' entry",
+    "period": "Sightings reported since 1887, with the best-known encounter in August 1969",
     "origin_type": "oral-tradition",
     "dating_confidence": "medium",
     "period_slug": "modern-folklore",
@@ -3504,7 +3502,7 @@
     "lng": -2.296,
     "category": "witch",
     "region": "Lancashire",
-    "summary": "In 1612, twelve people from the Pendle Hill area were tried for witchcraft in the most significant witch trial in English history. Ten were hanged.",
+    "summary": "In 1612 a pedlar collapsed after refusing to sell pins to Alizon Device, and twelve people around Pendle Hill were accused of murder by witchcraft. Ten were hanged.",
     "source": "https://en.wikipedia.org/wiki/Pendle_witches",
     "date_added": "2026-06-03",
     "tags": [
@@ -3512,7 +3510,7 @@
       "england",
       "lancashire"
     ],
-    "detail": "In the shadow of Pendle Hill in 1612, two rival families headed by the aged 'cunning women' known as Old Demdike and Old Chattox stood accused, with several neighbours, of a string of murders by witchcraft. The case grew from a beggar's curse that supposedly struck a pedlar lame, and unravelled into accusations of a witches' gathering at Malkin Tower on Good Friday.\n\nMuch of the testimony came from nine-year-old Jennet Device, whose evidence helped condemn members of her own family, including her mother. Ten of the accused were hanged at Lancaster and one died in gaol. The proceedings were recorded in extraordinary detail by the clerk of the court, Thomas Potts, in 'The Wonderfull Discoverie of Witches in the Countie of Lancaster' (1613), which remains our fullest window onto a Jacobean witch trial. Today Pendle Hill is inseparable from that history, drawing visitors to a landscape that has become a byword for English witchcraft.",
+    "detail": "In March 1612 Alizon Device, from the Forest of Pendle in Lancashire, met a Halifax pedlar named John Law and asked to buy some pins. He would not open his pack. Soon afterwards Law collapsed, partly paralysed, and when Alizon was brought to his bedside she confessed to harming him and said she deserved to die. The complaint went to Roger Nowell of Read Hall, a magistrate who had been told that year to list the county's recusants, and within days it reached two families who had been feuding for years. Alizon's grandmother Elizabeth Southerns, known as Old Demdike, headed one. Anne Whittle, known as Old Chattox, headed the other. Both were blind, both were in their eighties, and both had reputations as cunning women. Their own confessions damned them, and Alizon accused Chattox of killing her father, John Device, by witchcraft in 1601.\n\nOn Good Friday, 10 April 1612, Alizon's mother Elizabeth Device held a gathering at Malkin Tower, the family's home, and her son James stole a neighbour's sheep to feed the guests. Nowell treated it as a witches' meeting, and on 27 April he and his fellow magistrate Nicholas Bannister committed eight more people for trial. Twelve were accused in all. Demdike died in Lancaster Castle before she could be tried. Jennet Preston of Gisburn was tried separately at York in July for the murder of Thomas Lister of Westby Hall, and hanged on the Knavesmire on 29 July. The rest came before Sir James Altham and Sir Edward Bromley at the Lancaster summer assizes on 18 and 19 August, with no counsel to defend them and no right to call witnesses.\n\nThe chief witness was Jennet Device, about nine years old, who gave evidence against her mother, her brother James and her sister Alizon. Elizabeth Device cursed her in court and was removed before the child spoke. Chattox broke down and admitted killing Robert Nutter. Anne Redferne was acquitted of one murder, convicted of another, and never confessed. Alice Grey was acquitted. On 20 August nine of the Pendle accused were hanged at Gallows Hill above Lancaster: Alizon, Elizabeth and James Device, Anne Whittle, Anne Redferne, Alice Nutter, Katherine Hewitt, and John and Jane Bulcock. With Jennet Preston, that made ten.\n\nThe court's clerk, Thomas Potts, published the proceedings in 1613 as The Wonderfull Discoverie of Witches in the Countie of Lancaster, which is why the case is known in such detail. England executed perhaps 500 people for witchcraft between the fifteenth and eighteenth centuries, and these trials account for more than two per cent of them. A statue of Alice Nutter now stands in Roughlee, her home village below Pendle Hill.",
     "origin_date": "1612",
     "earliest_record": "Thomas Potts's 'The Wonderfull Discoverie of Witches in the Countie of Lancaster' (1613), the court clerk's own contemporary account",
     "period": "Jacobean England",
@@ -6359,18 +6357,16 @@
     "lng": -2.66,
     "category": "deity",
     "region": "Welsh Marches",
-    "summary": "The second daughter of the giant Plynlimon, who raced her sisters from the mountain summit to the sea. She became the River Wye, threading a quiet, winding path through borderland woods while her sisters rushed and roared.",
+    "summary": "Gwy, the River Wye, is one of three sisters who rose on Plynlimon and raced for the sea. She and Hafren took the long road through the meadows, at a traveller's pace.",
     "source": "https://en.wikipedia.org/wiki/River_Wye",
     "date_added": "2026-06-03",
     "tags": [
       "river",
       "sea",
       "mountain",
-      "forest",
-      "church",
       "wales"
     ],
-    "detail": "In the folklore of mid Wales, the mountain Pumlumon (Plynlimon) is father to three daughters, river spirits or Niskai in the Celtic tradition, who were set a challenge: each was given a single day to reach the sea, and whichever territory they covered before nightfall would be their dowry forever. The legend was first recorded by the Celtic scholar John Rhŷs, who heard it told in his youth in 1840s Ceredigion, and was later retold and analysed by Arthur Granville Bradley in 1920.\n\nGwy, the second sister, chose the path of beauty and contemplation. Where Hafren (the Severn) set out ambitiously eastward on a vast 220-mile journey through England, and Rheidol ran wild and short straight to Cardigan Bay, Gwy meandered south through the borderlands of Wales and England. She threaded her way through the wooded gorges of what is now the Wye Valley, lingering in the quiet stretches between Builth Wells and Hay-on-Wye before curving down through Herefordshire and the Forest of Dean to meet her sister Hafren at the Severn Estuary. Her 134-mile journey made her neither the longest nor the shortest of the three sisters, but the most serene.\n\nThe three-sisters legend belongs to a broader tradition of mythologising Welsh river origins through kinship narratives, giving landscape features the emotional logic of family relationships. The River Wye itself has been a designated Area of Outstanding Natural Beauty since 1971, and its passage through the border country, neither wholly Welsh nor wholly English, echoes the liminal character that the folklore assigns to Gwy: a spirit who chose to explore the boundary rather than commit to one side.",
+    "detail": "The River Wye rises on Pumlumon, or Plynlimon, in mid Wales, a few miles from the sources of the Severn and the Rheidol. A story told in the district makes the three rivers sisters, daughters of the mountain, who set out to see which of them would reach the sea first. Gwy is the Wye and Hafren the Severn. The third sister, the Rheidol, has the shortest way of all, straight west to Cardigan Bay.\n\nThe earliest version in print is a Montgomeryshire proverb, 'The three sisters', in Francis Grose's Provincial Glossary of 1787. There the Wye, the Severn and the 'Rhiddall' race to decide which shall first be married to the ocean. The Wye and the Severn, with the longer journeys, pick a route through soft meadows and go at a traveller's pace. The Rheidol, sure of her short run, stays behind, then has to make up the time by rushing wildly to the coast. John Randall's The Severn Valley (1862) adds that the sea was named after the winner, Môr Hafren, the Welsh name for the Bristol Channel. John Rhŷs, in Celtic Folklore (1901), remembered the tale from his boyhood at Ponterwyd in the 1840s, with the three sisters leaving Father Plynlimon in different directions.\n\nArthur Granville Bradley's A Book of the Severn (1920) turns it into a race for a dowry. The mountain god gives each daughter one day to reach the sea and promises her all the land she can cover before dark. Rheidol, the youngest and a lie-a-bed, is woken at midday to find her sisters long gone, runs west to a nearer sea, and arrives before sunset to find her lover waiting.\n\nGwy's own road is the long one Grose gave her. From the mountain she runs south and east past Rhayader, Builth Wells and Hay-on-Wye, through Hereford and Ross, and down the wooded gorge below Monmouth to join Hafren in the Severn estuary just below Chepstow. For much of that lower stretch the river marks the border between Wales and England, and since 1971 the valley has been protected as an Area of Outstanding Natural Beauty.",
     "pronunciation": "GOO-ee",
     "earliest_record": "Francis Grose's A Provincial Glossary (first published 1787) gives a Montgomeryshire proverb, 'The three sisters', in which the Wye, the Severn and the Rheidol run a race to decide which should first be married to the ocean. John Randall's The Severn Valley (1862) and John Rhŷs's Celtic Folklore: Welsh and Manx (1901), which recalls the tale from his boyhood at Ponterwyd in the 1840s, give fuller versions, and Arthur Granville Bradley retold it in A Book of the Severn (1920)",
     "period": "Current as a Montgomeryshire proverb by the late eighteenth century, and still told in Ceredigion in the 1840s",
@@ -9222,7 +9218,7 @@
       "ireland",
       "county-donegal"
     ],
-    "detail": "Caoranach is a monstrous water beast of Irish legend whose home is Lough Derg in County Donegal, one of Ireland's great pilgrimage sites. In the tradition she is named as the mother of demons, an oilliphéist (a serpent monster, from the Irish oll, great, and péist, worm or beast) eventually driven from the lake she had claimed as her own.\n\nThe older layer of the story has nothing to do with Saint Patrick. In it, Fionn mac Cumhaill and the Fianna are called on to deal with a hag terrorising the Lough Derg region. They kill her with an arrow from a distance, and on finding her body are warned never to break its thigh bone, for a monster lies sealed inside it. One of their number, Conan, breaks the bone regardless, and a small hairy worm crawls out and grows rapidly into a beast that devours the district's cattle, so that Conan has to fight his way out through its own mouth to kill it. It is this worm, loosed from the hag's bone, that becomes Caoranach.\n\nA later, Christianised telling gives the killing to Saint Patrick instead. He wrestles or hunts the monster through the dark water until her blood stains the lake and its stones red, which is how Lough Derg, 'the red lake', is said to have got its name. Some versions of this telling go further still and have Patrick fail to finish her off at all, leaving Caoranach to live on beneath Lough Derg to this day.\n\nIt is no accident that the island in Lough Derg became known as Saint Patrick's Purgatory, one of the most important medieval pilgrimage destinations in Europe. Caoranach's defeat, whichever version is told, gave the place its founding miracle. Where a monster once ruled the waters, penitents came to fast, pray and keep vigil. Between them, the Fianna's hunting tale and the Christian one bind two very different ages of Irish belief to the same stretch of water.",
+    "detail": "Caoranach is a monstrous water beast of Irish legend whose home is Lough Derg in County Donegal, one of Ireland's great pilgrimage sites. In the tradition she is named as the mother of demons, an oilliphéist (a serpent monster, from the Irish oll, great, and péist, worm or beast) eventually driven from the lake she had claimed as her own.\n\nThe older layer of the story has nothing to do with Saint Patrick. In it, Fionn mac Cumhaill and the Fianna are called on to deal with a hag terrorising the Lough Derg region. They kill her with an arrow from a distance, and on finding her body are warned never to break its thigh bone, for a monster lies sealed inside it. One of their number, Conan, breaks the bone regardless, and a small hairy worm crawls out and grows rapidly into a beast that devours the district's cattle, so that Conan has to fight his way out through its own mouth to kill it. It is this worm, loosed from the hag's bone, that becomes Caoranach.\n\nA later, Christianised telling gives the killing to Saint Patrick instead. He wrestles or hunts the monster through the dark water until her blood stains the lake and its stones red, which is how Lough Derg, 'the red lake', is said to have got its name. Some versions of this telling go further still and have Patrick fail to finish her off at all, leaving Caoranach to live on beneath Lough Derg to this day.\n\nThe oldest version in print is different again. John Richardson set it down in 1727, in a book attacking pilgrimage in Ireland, and said it had been invented to frighten pilgrims. In his telling Conan, called the son of Fionn mac Cumhaill, finds a worm in one of his own jawbones and throws it into Finlough, the White Lake. Within a day it has grown so big the lake can hardly hold it, and the people call it Caoranach. It sucks men and cattle into its mouth from a mile away, until the people agree to send it cattle to eat every day. Richardson has no hag and no Saint Patrick, and nobody kills the beast, but the lake still changes its name from the White Lake to Lough Derg, the Red Lake.\n\nIt is no accident that the island in Lough Derg became known as Saint Patrick's Purgatory, one of the most important medieval pilgrimage destinations in Europe. Caoranach's defeat, in the versions that have one, gave the place its founding miracle. Where a monster once ruled the waters, penitents came to fast, pray and keep vigil. Between them, the Fianna's hunting tale and the Christian one bind two very different ages of Irish belief to the same stretch of water.",
     "earliest_record": "John Richardson's The Great Folly, Superstition and Idolatry of Pilgrimages in Ireland (Dublin, 1727) tells how Conan threw a small worm into the lake, where it grew in a day into a beast the people called Caoranach, which drew men and cattle into its mouth from a mile away until a daily tribute of cattle was agreed. Richardson also says the lake took its name, the Red Lake, from the story. Later versions were collected for the Irish Folklore Commission's Schools' Collection in the 1930s",
     "period": "Recorded by 1727 as a story told to pilgrims at Lough Derg. Its age before that is unknown",
     "origin_type": "oral-tradition",
@@ -11894,11 +11890,11 @@
   },
   {
     "name": "Carricknagat Megalithic Tombs",
-    "lat": 54.3348,
-    "lng": -8.0045,
+    "lat": 54.1879,
+    "lng": -8.4,
     "category": "location",
     "region": "Carricknagat, County Sligo",
-    "summary": "Two Neolithic tombs near Ballygawley, the Giant’s Grave and Dermot & Gráinne’s Bed, whose name, ‘the cats’ stone’, hints at wild spirits haunting the ancient dead.",
+    "summary": "Two Neolithic tombs stand at Carraig na gCat, 'the rock of the cats', in County Sligo. One is called the Giant's Grave, the other the bed of the runaway lovers Diarmuid and Gráinne.",
     "source": "https://en.wikipedia.org/wiki/Carricknagat_Megalithic_Tombs",
     "date_added": "2026-05-30",
     "tags": [
@@ -11910,7 +11906,7 @@
       "haunting",
       "love"
     ],
-    "detail": "Carricknagat sits halfway between Ballygawley and Ballintogher in County Sligo, near a source of the Ballisodare River. Built between 4000 and 2500 BC, the site holds two distinct megalithic structures, each carrying its own folk name. The western tomb, a wedge-shaped gallery grave, is known locally as the Giant’s Grave. Its trapezoidal chamber, four metres long with jamb-divided inner sections, evokes the resting place of some colossal ancient being.\n\nThe second structure, a dolmen, bears the name Leaba Dhiarmada agus Ghráinne, or Dermot and Gráinne’s Bed. Across Ireland, dozens of megalithic tombs carry this title, each claimed as a stopping place where the legendary lovers rested during their flight from the ageing Fionn mac Cumhaill. That Carricknagat earned its own place in this cycle suggests the site held particular significance in local storytelling traditions.\n\nThe place-name itself carries a darker resonance. Carricknagat translates as ‘the cats’ stone’ or ‘the pine martens’ stone,’ reflecting a widespread folk belief that ancient monuments are haunted by wild animals representing the spirits of the dead who were interred there.",
+    "detail": "Carricknagat lies about halfway between Ballygawley and Ballintogher in County Sligo, near one of the sources of the Ballisodare River. Its two megalithic tombs were built some time between about 4000 and 2500 BC, are in state care as National Monument 277, and each carries its own folk name.\n\nThe western tomb, a wedge tomb, is known locally as the Giant's Grave. The inner end of its gallery, which faces south-south-east, survives as a trapezoidal space about four metres long and 2.6 metres across, divided into chambers by jamb stones set into the walls. The rear chamber is two metres long, and the outer one is marked by side-stones, an upright and three kerb-stones. The eastern monument, a dolmen, is called Dermot and Gráinne's Bed. In The Pursuit of Diarmuid and Gráinne, Gráinne runs away with Diarmuid rather than marry the ageing Fionn mac Cumhaill, and the pair flee across Ireland, never sleeping two nights in the same place. Dolmens and wedge tombs all over the country are pointed out as their beds, and Carricknagat's is one of many.\n\nThe place-name has a long paper trail. The Down Survey maps of 1655-7 give it as Carrigregatt, and spellings such as Carricknegatt and Carricknagatt follow in land records through the late seventeenth and eighteenth centuries. In 1836 John O'Donovan of the Ordnance Survey wrote it as Carraic na g-cat, 'rock of the cats', and the Placenames Database of Ireland gives the same meaning for the modern Irish form, Carraig na gCat. Anthony Weir, in Early Ireland: A Field Guide (1980), suggested the cats might be pine martens and linked the name to a wider habit of saying that ancient tombs are haunted by wild animals, perhaps the spirits of the dead buried there. The placenames database itself glosses the name only as the rock of the cats.",
     "origin_date": "c. 4000-2500 BC",
     "earliest_record": "Two Neolithic monuments: a wedge-shaped gallery grave/dolmen known as the Giant's Grave, and a second tomb known as Dermot & Gráinne's Bed, both built c. 4000-2500 BC",
     "period": "Neolithic Ireland",
@@ -13953,10 +13949,11 @@
     "sources": [
       "https://www.scotlandshop.com/tartanblog/famous-faces-clan-macneil",
       "https://www.historicenvironment.scot/visit-a-place/places/kisimul-castle/history/",
-      "https://canmore.org.uk/site/21390/barra-kiessimul-castle"
+      "https://canmore.org.uk/site/21390/barra-kiessimul-castle",
+      "https://www.undiscoveredscotland.co.uk/usebooks/martin-westernislands/section07.html"
     ],
     "origin_date": "mid-to-late 16th century (reign of Elizabeth I, 1558-1603)",
-    "earliest_record": "No specific contemporary document located beyond clan-history retellings; Historic Environment Scotland's Kisimul Castle history states he held the castle by 1560",
+    "earliest_record": "No contemporary record of the herald's proclamation has been found. Martin Martin's Description of the Western Islands of Scotland (1703) describes Kisimul as the seat of MacNeil of Barra, with a constable on the wall who refused strangers entry, but does not mention the proclamation.",
     "period": "16th century, Elizabethan/early Jacobean era",
     "historical_setting": "Clan MacNeil piracy against English shipping from Kisimul Castle, Isle of Barra, amid tensions surrounding Mary, Queen of Scots",
     "origin_type": "historical-event",
@@ -14919,7 +14916,8 @@
       "england",
       "isle-of-wight",
       "curse",
-      "drowning"
+      "drowning",
+      "witch"
     ],
     "detail": "Molly Downer is remembered as the last person on the Isle of Wight to be popularly branded a witch. She lived at Hillway, near Bembridge, in a thatched cottage still known locally as Witches Hatch, which is said to date from 1558, long before her time. Accounts of her background differ. One makes her the illegitimate daughter of the Reverend Barwis of Niton, who left her a small sum when he died; another says her family's money came from smuggling, and that she enticed customs men into her house so that she could drink at their expense.\n\nShe lived alone and kept to herself, and visitors came away talking of bottles of strange liquids and dolls stuck with pins. Villagers credited her with the evil eye and blamed her for sick animals, failed crops and illness, though many also went to her as a charmer to have minor ailments cured. A local woman named Harriet took to taunting and harassing her, and Molly cursed her in return, swearing that if good fortune ever came to Harriet, she would die before she could enjoy it. When money did come to Harriet, she died before she could spend it. One account dates this to 1847, while the story is also said to have appeared in print in 1844, so the chronology of the legend is unsettled. Another tale has her neighbours baking a 'witch cake' from her hair and blood and feeding it to a dog to test her powers.\n\nMolly was found dead by a woman who used to lend her books, and she was buried without rites in Brading churchyard. Her story was told as a ballad in Ballads of the Isle of Wight, and it has stayed in island memory since. Ventnor Brewery named an ale after her, and in 2023 the Tide Nor Time Players staged The Molly Downer Musical at the Ventnor Fringe.",
     "date_added": "2026-06-11",
@@ -14998,7 +14996,8 @@
       "scotland",
       "fife",
       "coast",
-      "curse"
+      "curse",
+      "witch"
     ],
     "detail": "Lilias Adie was an elderly woman from Torryburn, a village on the Fife shore of the Firth of Forth, who was accused of witchcraft in 1704, probably when she was over sixty. Her accuser, Jean Bizet, had warned neighbours to 'beware lest Lilias Adie come upon you and your child'. Adie was questioned by the parish minister, the Reverend Allan Logan, and held for more than a month before she confessed. In her confession the Devil had met her in a cornfield at sunset wearing a hat, had cold pale skin and hooves cloven like a cow's, made her renounce her baptism and lay with her, and later came to her house as a shadow. She admitted going to meetings of witches but would not name anyone else who was there, however often she was asked. She died in custody that year, possibly by her own hand, before her case was concluded and before any sentence was passed.\n\nBecause she had not been convicted she could not be burned, but Torryburn was still afraid of her. She was buried in a wooden box on the foreshore of Torryburn Bay, between the high and low tide marks, under a heavy sandstone slab, in keeping with the belief that the sea and the weight of the stone would keep a witch from rising. Hers is the only known grave of an accused witch in Scotland laid between the tides.\n\nThe slab did not protect her for long. In 1852 collectors of curiosities dug up her remains, and reported a coffin six and a half feet long and thighbones like those of a six-foot man. By 1875 the skull was in the private museum of the Dunfermline antiquarian Joseph Neil Paton; it was exhibited to the Fifeshire Medical Association in 1884, photographed in 1904, and later passed to the University of St Andrews museum. It was last seen on show at the Empire Exhibition in Glasgow in 1938 and has not been traced since. A walking stick cut from her coffin wood, carved 'Lilias Addie, 1704', was given to Pittencrieff House Museum in 1927. In 2014 the historian Louise Yeoman and Fife Council archaeologist Douglas Speirs used nineteenth-century records to find the slab again on the shore. Three years later a team at the University of Dundee built a digital reconstruction of her face from the old photographs. Fife Council appealed in 2019 for the missing remains so that she could be given a proper burial, and on 31 August that year, 315 years after her death, a wreath was laid at the grave as part of a memorial service in Torryburn.",
     "date_added": "2026-06-11",
@@ -15072,7 +15071,7 @@
     "lng": -7.253,
     "category": "witch",
     "region": "Kilkenny, County Kilkenny, Ireland",
-    "summary": "Petronilla de Meath, maidservant of Alice Kyteler, was burned at Kilkenny on 3 November 1324, the first person executed for witchcraft in Ireland, after torture forced her confession while her mistress escaped.",
+    "summary": "Tortured into swearing that her mistress Alice Kyteler flew on an anointed beam and kept a demon lover, Petronilla de Meath was burned at Kilkenny in 1324. Alice escaped.",
     "source": "https://en.wikipedia.org/wiki/Petronilla_de_Meath",
     "date_added": "2026-06-12",
     "tags": [
@@ -15080,7 +15079,7 @@
       "ireland",
       "county-kilkenny"
     ],
-    "detail": "Petronilla de Meath was the maidservant of the wealthy Kilkenny noblewoman Alice Kyteler, and in 1324 she became the first person known to have been burned for heresy and witchcraft in Ireland. When Alice Kyteler was accused before Richard de Ledrede, the zealous Bishop of Ossory, of sorcery, of poisoning her husbands and of consorting with a demon familiar named Robin Artisson, her wealth and powerful connections allowed her to flee the country, but Petronilla could not escape.\n\nSeized in her mistress's place, the servant was flogged and tortured until she confessed to acting as Kyteler's accomplice in witchcraft, and on 3 November 1324 she was burned at the stake in Kilkenny. Her execution, decades ahead of the great European witch-hunts, marked the importation into Ireland of the new continental idea of diabolical witchcraft, and stands as a stark early example of how the poor and powerless paid the price for accusations against the rich. Petronilla de Meath is remembered as the first witch burned in Ireland, condemned for the crimes of the mistress who escaped.",
+    "detail": "Petronilla de Meath was a servant in the Kilkenny household of Alice Kyteler, a wealthy woman of Flemish descent who lent money (Edward II appears among her debtors) and had married four times: William Outlaw, Adam le Blund of Callan, Richard de Valle and Sir John le Poer. The first accusations came from le Blund's children, who resented that their father's property had passed to Alice's son, William Outlaw. In 1324 Richard de Ledrede, Bishop of Ossory, who had spent time at the papal court of John XXII in Avignon, took up the case and brought seven charges against Alice and her circle. They were said to have denied Christ, sacrificed animals at crossroads to a demon called the son of Art, held night meetings in church with stolen keys, and brewed potions from grave remains and the bodies of infants. Alice was said to keep an incubus that came to her as a cat, a shaggy black dog or a black man, and to have killed her husbands by sorcery.\n\nAlice had money and allies. The case turned into a political quarrel that reached Dublin, and for a time Ledrede himself was imprisoned in Kilkenny Castle. When Alice and eleven associates were finally found guilty of heresy, she fled to England or Flanders, taking Petronilla's daughter Sarah (called Basilia in one chronicle) with her. William Outlaw was convicted too, but escaped punishment by promising, among other things, to roof St Canice's Cathedral with lead.\n\nPetronilla had no such protection. Ledrede's own narrative says she was flogged through six parishes, and Kilkenny's heritage office counts seven rounds of torture. She confessed that she and Alice had used lighted wax candles to pronounce sentences of excommunication, that they had smeared an ointment on a wooden beam that carried them through the air, and that Alice had a demon lover. She called her mistress the most skilled witch in the realm, and was made to repeat it all in public. On 3 November 1324 she was burned at the stake in Kilkenny, the first person known to have been put to death by fire for heresy in Ireland. The Franciscan annalist John Clyn recorded her crimes as sorcery, lot-casting and sacrifice to demons.\n\nThe case brought the continental idea of the diabolical witch to Ireland almost three centuries before the Pendle trials in England, and the servant died for it while the mistress lived. Seven hundred years later Kilkenny marked the anniversary with talks, tours and a learning pack for every primary school child in the county, and on 3 November 2024 St Canice's Cathedral held a Civic Service of Atonement and Forgiveness.",
     "origin_date": "1324",
     "earliest_record": "Bishop Richard de Ledrede's own contemporary register documents the proceedings against Alice Kyteler and Petronilla de Meath; her execution is precisely dated to 3 November 1324",
     "period": "High Medieval Ireland",
@@ -15482,7 +15481,8 @@
     "sources": [
       "https://isleofjura.scot/jura-island-of-deer-or-the-cursed-isle/",
       "https://www.scotclans.com/blogs/bletherskite/prophecy-scottish-second-sight",
-      "https://thetyee.ca/Views/2004/01/22/Living_With_the_Curse_of_the_Campbells/"
+      "https://thetyee.ca/Views/2004/01/22/Living_With_the_Curse_of_the_Campbells/",
+      "https://glasgowbenefactors.com/2017/10/24/captain-campbell-of-jura/"
     ],
     "period": "Curse traditionally said to date to the early 18th century; its supposed fulfilment is dated to 1938",
     "historical_setting": "The eviction of an elderly seer by the Campbell landlords who then dominated Jura, and the departure of Charles Campbell from the island in 1938",
@@ -15491,7 +15491,7 @@
     "dating_confidence": "low",
     "period_slug": "stuart-britain",
     "origin_date": "The prophecy is attributed to the early eighteenth century, and its reported fulfilment is dated to 1938",
-    "earliest_record": "No earlier written record survives. The story is remembered as island oral tradition and appears today chiefly in modern heritage and tourism writing about Jura."
+    "earliest_record": "Donald Budge, Jura, an Island of Argyll (1960), is the earliest printed source cited for the curse and for the last laird's departure from the island by cart."
   },
   {
     "name": "Hard Apple Blyth, the Smuggler of Paglesham",
@@ -16396,8 +16396,8 @@
     "lng": -3.595,
     "category": "witch",
     "region": "Dunning, Perthshire",
-    "summary": "A 20-foot cairn near Dunning, topped with a cross and painted 'Maggie Wall burnt here 1657 as a witch', memorialises a woman for whom no historical record exists, a monument to all Scotland's accused.",
-    "detail": "On a quiet road outside Dunning in Perthshire stands one of Scotland's strangest monuments: a rough cairn some twenty feet high, crowned by a cross, on which is painted in white letters 'Maggie Wall burnt here 1657 as a witch'. Visitors leave coins, feathers, flowers and candles at its foot, and the inscription is repainted by unknown hands to keep it legible.\n\nThe mystery is that no Maggie Wall appears in any record. The exhaustive Survey of Scottish Witchcraft, which lists every documented trial between 1563 and 1736, contains no such woman, and the monument itself seems to date only from the late eighteenth century. Whether she existed, or whether the cairn commemorates some half-remembered local victim under an invented name, has never been resolved. In its very anonymity the monument has become something larger, a memorial to the thousands of mostly poor women accused and killed in Scotland's witch-hunts, a named stone standing in for all the nameless.",
+    "summary": "A cairn near Dunning carries the painted words 'Maggie Wall burnt here 1657 as a witch', yet no trial record names her. Someone keeps repainting them.",
+    "detail": "About a mile west of Dunning in Perthshire, a roughly built cairn nearly twenty feet high stands beside the road, topped with a slab cross. White letters on its stones read 'Maggie Wall burnt here 1657 as a witch'. They are painted, not cut, and when they fade someone repaints them along the old outlines. Nobody owns up to it. Visitors leave coins, flowers and candles at the foot, and the Perthshire historian Archie McKerracher reported a wreath laid every year with a card blaming her death on the Church.\n\nNo Maggie Wall appears in any surviving record of Scotland's witch trials. Dunning did burn witches. Six people were executed there in 1663, in a wood on the far side of the village, and a charmer named Johnnie Gothrie was tried in 1657, the year on the cairn, and lived. None of the recorded names is hers. The monument is no easier to date. The first record of it comes from around 1800, and Historic Environment Scotland, which lists it at Category B as 'Maggie Walls Monument', gives its date only as uncertain. The trees around it were once known locally as Maggie Wall's Wood.\n\nLocal explanations point to the Rollos of Duncrub, who owned the land. The Dunning historian Kenny Laing believed a Lord Rollo had the cairn built on his estate, and one story says it went up while Lady Rollo, who disapproved, was away from home. Another thread runs back to 1652, when about 120 women attacked a party from the Presbytery of Perth that had come to discipline Dunning's minister, George Muschet, and Maggie may have been remembered as one of them. The writer Geoff Holder has suggested she is a composite figure, named after fields marked on old maps, and that the cairn commemorates all the women burned at Dunning. Whoever built it and for whatever reason, people now visit it as a memorial to the women killed in Scotland's witch-hunts, most of whom have no monument at all.",
     "source": "https://en.wikipedia.org/wiki/Maggie_Wall",
     "date_added": "2026-06-14",
     "tags": [
@@ -16406,7 +16406,7 @@
       "perthshire"
     ],
     "origin_date": "Late 18th century (the monument's own construction date); 1657 is the date painted on the cairn but is entirely unverified. No such person appears in the Survey of Scottish Witchcraft's comprehensive 1563-1736 trial records",
-    "period": "The monument itself dates from the late 1700s; the '1657' burning it claims to commemorate has no corroborating historical record of any kind",
+    "period": "The cairn is first recorded around 1800, and its exact date is uncertain. No record of a 1657 burning of anyone called Maggie Wall has been found",
     "origin_type": "oral-tradition",
     "dating_confidence": "low",
     "period_slug": "georgian-britain",
@@ -16837,7 +16837,7 @@
       "england",
       "devon"
     ],
-    "earliest_record": "The Daily Mail, 14 October 1921, p.9, 'Unseen Hands – Eerie Mystery of Devon Road' by T. Gifford",
+    "earliest_record": "The Daily Mail, 14 October 1921, p.9, 'The Unseen Hands' by T. Gifford, followed on 17 October by a report headed 'Unseen Hands, Eerie Mystery of Devon Road'",
     "period": "early 20th century (1910s-1921)",
     "historical_setting": "the B3212 road between Postbridge and Two Bridges on Dartmoor, Devon, during the early era of motoring; unexplained swerving accidents were reported by cyclists and motorists from around 1910, culminating in the fatal June 1921 motorcycle crash that killed E.H. Helby, medical officer of Dartmoor Prison, while his two children survived in the sidecar",
     "origin_type": "historical-event",
@@ -20134,8 +20134,8 @@
       "curse",
       "healing"
     ],
-    "earliest_record": "The Irish Folklore Commission's Schools' Collection (Bailiúchán na Scol, 1930s), collected by Annie M. Dunleavy from Mrs Patrick Boyle of Urlaur, already the entry's own existing primary source",
-    "period": "Recorded in the 1930s; narrative setting is 'roughly a generation before the account was written down', placing the events themselves around the 1900s-1910s",
+    "earliest_record": "Irish Folklore Commission, Schools' Collection (1937-1939), written down by Annie M. Dunleavy at Teamhrán national school, County Mayo. The account says Kitty Kilroy lived about thirty years before it was written.",
+    "period": "Recorded in the late 1930s. The account places Kitty Kilroy about thirty years earlier, around the first decade of the twentieth century.",
     "cultural_tradition": "A community reputation-and-rumour account rather than a documented court case",
     "origin_type": "oral-tradition",
     "dating_confidence": "medium",
@@ -20647,9 +20647,10 @@
       "https://www.wirralhistory.uk/redcap.html",
       "http://oldwirral.net/files/Whatever_happened_to_Mother_Redcap_s_Treasure.pdf",
       "https://h2g2.com/edited_entry/A88003811",
-      "https://www.hiddenwirral.org/legend-of-mother-redcaps/4583650780"
+      "https://www.hiddenwirral.org/legend-of-mother-redcaps/4583650780",
+      "https://www.gutenberg.org/ebooks/21324"
     ],
-    "earliest_record": "The smugglers' caves and tunnels of the Red and White Noses are described from firsthand visits by the Liverpool antiquarian James Stonehouse in the mid nineteenth century, well before the 1927 newspaper article that supplies the innkeeper's name",
+    "earliest_record": "James Stonehouse, Recollections of Old Liverpool, by a Nonagenarian (1863), describes \"Mother Redcap's\" near Egremont from his own visits. He records the keeper's red hood, her hiding places for seamen escaping the press gang, the pay and prize money they left with her, and the belief that her hoard was never found after her death.",
     "historical_setting": "Wallasey's reputation as a smuggling and wrecking coast in the eighteenth and early nineteenth centuries, with the tavern said to stand on what is now Egremont Promenade"
   },
   {
@@ -21041,7 +21042,8 @@
       "https://www.kentonline.co.uk/maidstone/news/the-truth-about-the-ghost-46573/",
       "https://www.hauntedrooms.co.uk/bluebell-hill-ghost-kent",
       "https://www.kentonline.co.uk/maidstone/news/the-true-story-behind-the-ghost-of-blue-bell-hill-214650/",
-      "https://www.assap.ac.uk/articles/detail/blue-bell-hill-phantom-hitch-hiker"
+      "https://www.assap.ac.uk/articles/detail/blue-bell-hill-phantom-hitch-hiker",
+      "https://brian-haughton.com/ancient-mysteries-articles/blue-bell-hill-ghost/"
     ],
     "tags": [
       "england",
@@ -21051,10 +21053,11 @@
       "spectral"
     ],
     "origin_type": "historical-event",
-    "dating_confidence": "high",
+    "dating_confidence": "medium",
     "period_slug": "modern-folklore",
     "period": "The founding crash is dated 19 November 1965. Hitchhiker reports began within about a year and were being systematically collected by 1968, with further documented cases in 1974, 1977, 1992 and 1993.",
-    "date_added": "2026-09-03"
+    "date_added": "2026-09-03",
+    "earliest_record": "The Kent Messenger of 8 December 1967 carries the earliest printed reference to the phantom hitchhiker that the researcher Sean Tudor has found, followed by the Maidstone Gazette of 10 September 1968, which reported the local investigator Tom Harber's search for witnesses."
   },
   {
     "name": "The Haunted Gallery, Hampton Court",

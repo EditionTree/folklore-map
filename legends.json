@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16T11:37:46.930571Z",
+  "generated": "2026-12-13T15:40:37.577164Z",
   "total": 739,
   "categories": {
     "beast": "Beasts",
@@ -3162,10 +3162,16 @@
         "county-donegal"
       ],
       "detail": "Caoranach is a monstrous water beast of Irish legend whose home is Lough Derg in County Donegal, one of Ireland's great pilgrimage sites. In the tradition she is named as the mother of demons, an oilliphéist (a serpent monster, from the Irish oll, great, and péist, worm or beast) eventually driven from the lake she had claimed as her own.\n\nThe older layer of the story has nothing to do with Saint Patrick. In it, Fionn mac Cumhaill and the Fianna are called on to deal with a hag terrorising the Lough Derg region. They kill her with an arrow from a distance, and on finding her body are warned never to break its thigh bone, for a monster lies sealed inside it. One of their number, Conan, breaks the bone regardless, and a small hairy worm crawls out and grows rapidly into a beast that devours the district's cattle, so that Conan has to fight his way out through its own mouth to kill it. It is this worm, loosed from the hag's bone, that becomes Caoranach.\n\nA later, Christianised telling gives the killing to Saint Patrick instead. He wrestles or hunts the monster through the dark water until her blood stains the lake and its stones red, which is how Lough Derg, 'the red lake', is said to have got its name. Some versions of this telling go further still and have Patrick fail to finish her off at all, leaving Caoranach to live on beneath Lough Derg to this day.\n\nIt is no accident that the island in Lough Derg became known as Saint Patrick's Purgatory, one of the most important medieval pilgrimage destinations in Europe. Caoranach's defeat, whichever version is told, gave the place its founding miracle. Where a monster once ruled the waters, penitents came to fast, pray and keep vigil. Between them, the Fianna's hunting tale and the Christian one bind two very different ages of Irish belief to the same stretch of water.",
-      "earliest_record": "Does not appear in the earliest St Patrick hagiographies (Muirchú, Tírechán); the Lough Derg pilgrimage site itself is documented from as early as 1185 and became widely known through Henry of Saltrey's 12th-century Latin 'Tractatus de Purgatorio Sancti Patricii', but the Caoranach figure specifically surfaces only in later Irish folklore collections and retellings of Patrick's life",
-      "period": "Uncertain; the associated pilgrimage site is documented from the 12th century, but the monster figure itself is a later folkloric addition",
+      "earliest_record": "John Richardson's The Great Folly, Superstition and Idolatry of Pilgrimages in Ireland (Dublin, 1727) tells how Conan threw a small worm into the lake, where it grew in a day into a beast the people called Caoranach, which drew men and cattle into its mouth from a mile away until a daily tribute of cattle was agreed. Richardson also says the lake took its name, the Red Lake, from the story. Later versions were collected for the Irish Folklore Commission's Schools' Collection in the 1930s",
+      "period": "Recorded by 1727 as a story told to pilgrims at Lough Derg. Its age before that is unknown",
       "origin_type": "oral-tradition",
-      "dating_confidence": "low"
+      "dating_confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lough_Derg,_County_Donegal",
+        "https://james-l-smith.github.io/digital-derg-omeka-static/items/484/",
+        "https://en.wikipedia.org/wiki/Caor%C3%A1nach",
+        "https://www.duchas.ie/en/cbes/4428271/4390433/4441537"
+      ]
     },
     {
       "name": "Carman the Sorceress",
@@ -3251,7 +3257,11 @@
       "period": "Neolithic Ireland",
       "origin_type": "archaeological",
       "dating_confidence": "high",
-      "period_slug": "prehistoric-britain"
+      "period_slug": "prehistoric-britain",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carricknagat_Megalithic_Tombs",
+        "https://www.logainm.ie/en/45062"
+      ]
     },
     {
       "name": "Carrigagulla",
@@ -4580,7 +4590,7 @@
       "lng": -4.632,
       "category": "ghost",
       "region": "Cornwall",
-      "summary": "A spectral hunt led by the wicked priest Dando, doomed to ride forever with infernal hounds after refusing to give up his game to the Devil.",
+      "summary": "A hard-drinking priest of St Germans swore he would follow his game to hell, and a stranger on a black horse took him at his word.",
       "source": "https://en.wikipedia.org/wiki/Dando's_dogs",
       "date_added": "2026-06-03",
       "tags": [
@@ -4589,7 +4599,7 @@
         "england",
         "cornwall"
       ],
-      "detail": "Dando and his dogs are a Cornish form of the Wild Hunt, a cautionary tale of a worldly, hard-hunting priest of the parish of St Germans who cared more for the chase and his pleasures than for his calling. Hunting one Sunday and crying that he would go to hell itself for a drink if none could be found on earth, Dando was answered: a dark stranger appeared, handed him a draught, and when the priest's hounds turned snarling on the newcomer, the stranger swept up Dando and his whole pack onto his black horse and plunged with them into the river and away.\n\nEver since, the country folk said, Dando and his dogs may be heard on stormy nights sweeping across the Cornish sky and moors in a spectral hunt, the baying of the hounds carrying on the wind. Collected by the Cornish folklorist Robert Hunt in his 'Popular Romances of the West of England' (1865), Dando's Dogs is Cornwall's own telling of the demon huntsman carried off for his impiety, a local strand of the great European Wild Hunt tradition.",
+      "detail": "Dando was a priest attached to the old priory church at St Germans in south-east Cornwall. He was well liked, being good-natured and easy on his parishioners' failings, but he loved food, drink and above all hunting, and as he grew older he rode his horses and hounds across fields and gardens with less and less care for who suffered. In time he hunted even on Sundays, with companions to keep him supplied with drink.\n\nOne Sunday the hunt ran long over the Erth estate, and when Dando called for drink there was none left. If none could be had on earth, he said, they had better go to hell for it. A well-dressed huntsman nobody had noticed came forward with a richly worked flask, saying it had been distilled in exactly that place, and Dando drank deep. When he saw the stranger helping himself to the morning's kill he tried to snatch the game back, fell from his horse, got up and swore he would follow it to hell before he gave it up. The stranger answered that he would, swung him up onto the saddle of his black horse and galloped downhill to the River Lynher, the hounds racing behind. Horse, riders and hounds plunged into the water in a burst of fire that set the river boiling for a moment, and then it ran on as before. Dando was never seen again.\n\nRobert Hunt collected the tale for his Popular Romances of the West of England (1865). In his telling the priest's dogs are still heard early on Sunday mornings, in full cry as if after game, and he linked them with Cheney's hounds and the Wish hounds of Dartmoor as versions of the same story, Cornwall's own share of the Wild Hunt. Hunt also wrote that frightened parishioners gave gifts to the church afterwards, among them a bishop's chair carved with Dando and his dogs, and he told doubters that the chair could still be seen in St Germans church.",
       "sources": [
         "https://en.wikipedia.org/wiki/Dando's_dogs",
         "https://www.gutenberg.org/files/59033/59033-h/59033-h.htm"
@@ -5841,7 +5851,7 @@
       "lng": -0.993,
       "category": "deity",
       "region": "East Midlands",
-      "summary": "The spirit within the elder tree must be asked before the first cut. Burn her wood without asking, tradition warns, and a death follows in the household within the year.",
+      "summary": "In Lincolnshire nobody cut elder without first asking the Old Girl for her wood. Take it without her leave, and she followed it into your house.",
       "source": "https://en.wikipedia.org/wiki/Sambucus#Folklore",
       "date_added": "2026-06-03",
       "tags": [
@@ -5850,11 +5860,16 @@
         "england",
         "east midlands"
       ],
-      "detail": "The Elder Mother is a plant spirit tied to the elder tree (Sambucus nigra), known as Hyldemor in Denmark and under various local names elsewhere in England. In English folk tradition, the elder was regarded as one of the most supernaturally charged trees in the country, and the customs surrounding it were recorded by 17th and 18th-century antiquaries across the Midlands and the south of England. The most widely attested belief was that before cutting any part of an elder, whether branch, root, or leaf, the cutter must remove their hat and ask permission aloud. Without this permission, the spirit within the tree would take its revenge on the household.\n\nThe consequences of burning elder wood without asking were considered particularly severe. The tradition held that a death would follow within the household before the year was out. This was not general bad luck but specific retributive logic: the Elder Mother had been killed without her consent and would take a life in exchange. Katharine Briggs, in the Dictionary of British Folk-Tales (1970) and An Encyclopedia of Fairies (1976), documents the elder-spirit tradition as one of the most persistent plant-spirit beliefs in England, continuous from at least the Tudor period into the living memory of her informants. The exact form of the danger varied by county (in some regions it was the children of the household who were most at risk), but the prohibition on burning elder was remarkably consistent across England.\n\nThe elder's ambiguous status ran deeper than a single spirit. In Christian tradition, Judas Iscariot was said to have hanged himself on an elder, explaining the tree's drooping habit; in another strand of tradition, the Cross was made from elder wood. These associations with betrayal and execution reinforced the elder's reputation as a dangerous tree to interfere with. Medicinally, however, the elder was one of the most useful plants in the hedgerow: its flowers made anti-inflammatory cordials, its berries produced medicines for colds and fevers. This gave it a double identity, a tree that healed when approached correctly but killed when treated carelessly. The Elder Mother figure reconciles this duality, offering wood and medicine freely to those who ask but exacting full payment from those who take without asking.",
-      "earliest_record": "John Aubrey (17th-century antiquary) recorded elder-tree beliefs, though the specific 'ask permission before cutting' custom has not been traced to Aubrey's own text; Katharine Briggs's 'Dictionary of British Folk-Tales' (1970) and 'An Encyclopedia of Fairies' (1976) are the entry's own cited sources for the tradition's continuity from the Tudor period",
-      "period": "Documented by 17th-18th century English antiquaries through to Briggs's 20th-century academic collection",
+      "detail": "The Elder Mother is the spirit who lives in the elder tree (Sambucus nigra) and owns its wood. In Denmark she was the Hyldemoer, the elder-mother, or Hyldequinde, the elder-woman, and Thomas Keightley's Fairy Mythology (1828) recorded the Danish belief that anyone who built with elder without first asking her leave would be haunted or tormented by her. Danes also said that anyone who stood under an elder on Midsummer Eve would see the Elf-king and his host ride by, and an elder twig held in the mouth was thought to drive off evil spirits and ease toothache. In England she was known best in Lincolnshire, where she was called the Old Lady or the Old Girl, and the asking had a set form of words. Charlotte Burne's Handbook of Folklore gives it as 'Old girl, give me some of thy wood and I will give thee some of mine when I grow into a tree', a promise to repay the tree in kind after death.\n\nIn one Lincolnshire account a woman nursing a sick child explained that her husband had mended the cradle with a new rocker of elder wood without asking the Old Lady, who then pinched the baby black and blue. In Somerset a farmer found an elder-witch milking his cow and fired a silver bullet at her and missed, and in Northamptonshire a man cut an elder stick that bled, then met the village witch with a bandaged arm. Burning elder carried its own warning, and in some households it was said that putting elder on the fire would bring a death in the family before the year was out. Katharine Briggs gathered several of these accounts in An Encyclopedia of Fairies (1976).\n\nThe elder was also one of the most useful trees in the hedgerow. Its flowers and berries went into cordials and remedies for colds and fevers, elder twigs were carried against rheumatism, and crosses of elder were nailed to cowsheds and stables to keep evil out. A common belief held that lightning never struck an elder. Christian legend added that Judas hanged himself on one, and the tree turns up again in the Rollright Stones legend on the Oxfordshire-Warwickshire border, where the witch who turned a king and his knights to stone became an elder herself.",
+      "earliest_record": "The clearest English record is R. M. Heanley's account of Lincolnshire Marshland belief, reprinted in Gutch and Peacock's County Folk-Lore vol. V, Lincolnshire (1908), with a version in Lincolnshire Notes and Queries vol. i. A woodcutter there would not cut living elder without asking the Old Gal's leave, and a mother blamed her baby's illness on a cradle rocker made of elder without the Old Lady's permission. Thomas Keightley's The Fairy Mythology (1828) records the Danish Hyldemoer",
+      "period": "Recorded in English folklore collections of the late nineteenth and early twentieth centuries, with a Danish counterpart in print by 1828",
       "origin_type": "oral-tradition",
-      "dating_confidence": "low"
+      "dating_confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sambucus#Folklore",
+        "https://en.wikipedia.org/wiki/Elder_Mother",
+        "https://archive.org/details/countyfolklore05folkuoft"
+      ]
     },
     {
       "name": "Elfhame",
@@ -7774,10 +7789,16 @@
       ],
       "detail": "In the folklore of mid Wales, the mountain Pumlumon (Plynlimon) is father to three daughters, river spirits or Niskai in the Celtic tradition, who were set a challenge: each was given a single day to reach the sea, and whichever territory they covered before nightfall would be their dowry forever. The legend was first recorded by the Celtic scholar John Rhŷs, who heard it told in his youth in 1840s Ceredigion, and was later retold and analysed by Arthur Granville Bradley in 1920.\n\nGwy, the second sister, chose the path of beauty and contemplation. Where Hafren (the Severn) set out ambitiously eastward on a vast 220-mile journey through England, and Rheidol ran wild and short straight to Cardigan Bay, Gwy meandered south through the borderlands of Wales and England. She threaded her way through the wooded gorges of what is now the Wye Valley, lingering in the quiet stretches between Builth Wells and Hay-on-Wye before curving down through Herefordshire and the Forest of Dean to meet her sister Hafren at the Severn Estuary. Her 134-mile journey made her neither the longest nor the shortest of the three sisters, but the most serene.\n\nThe three-sisters legend belongs to a broader tradition of mythologising Welsh river origins through kinship narratives, giving landscape features the emotional logic of family relationships. The River Wye itself has been a designated Area of Outstanding Natural Beauty since 1971, and its passage through the border country, neither wholly Welsh nor wholly English, echoes the liminal character that the folklore assigns to Gwy: a spirit who chose to explore the boundary rather than commit to one side.",
       "pronunciation": "GOO-ee",
-      "earliest_record": "First recorded by the Celtic scholar John Rhŷs, who heard the tale in his youth in 1840s Ceredigion, and later retold and analysed by Arthur Granville Bradley in 1920.",
-      "period": "Oral tradition current in 1840s Ceredigion; first scholarly analysis in 1920",
+      "earliest_record": "Francis Grose's A Provincial Glossary (first published 1787) gives a Montgomeryshire proverb, 'The three sisters', in which the Wye, the Severn and the Rheidol run a race to decide which should first be married to the ocean. John Randall's The Severn Valley (1862) and John Rhŷs's Celtic Folklore: Welsh and Manx (1901), which recalls the tale from his boyhood at Ponterwyd in the 1840s, give fuller versions, and Arthur Granville Bradley retold it in A Book of the Severn (1920)",
+      "period": "Current as a Montgomeryshire proverb by the late eighteenth century, and still told in Ceredigion in the 1840s",
       "origin_type": "oral-tradition",
-      "dating_confidence": "high"
+      "dating_confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/River_Wye",
+        "https://words.fromoldbooks.org/Grose-ProvincialDictionary/local-proverbs/montgomeryshire-the-three-sisters.html",
+        "https://en.wikipedia.org/wiki/Afon_Rheidol",
+        "https://www.gutenberg.org/ebooks/55989"
+      ]
     },
     {
       "name": "Gwydion fab Dôn",
@@ -8516,7 +8537,7 @@
       "lng": -4.937,
       "category": "location",
       "region": "Cornwall",
-      "summary": "A May Day custom in which the 'Obby 'Oss dances through Padstow with music, pursuit, and ritual energy. It is one of Britain's most famous surviving folk ceremonies.",
+      "summary": "At midnight on May Eve Padstow starts singing, and by morning two black 'Osses with snapping jaws are dancing through the streets, sinking to the ground in mock death and rising again.",
       "source": "https://en.wikipedia.org/wiki/%27Obby_%27Oss_festival",
       "date_added": "2026-06-03",
       "tags": [
@@ -8524,7 +8545,7 @@
         "england",
         "cornwall"
       ],
-      "detail": "The 'Obby 'Oss of Padstow is one of the oldest and most vigorous surviving folk customs in Britain, a May Day rite that fills the Cornish harbour town each first of May with music, greenery and dense, singing crowds. From dawn the streets ring with the 'Morning Song', and two great hobby horses, the 'Old' 'Oss and the 'Blue Ribbon' 'Oss, caper through the town: fearsome black hooped figures with snapping masks and tar-black skirts, each led by a costumed 'Teaser' and pursued by accordions, drums and singers.\n\nThrough the day the 'Oss periodically 'dies', sinking to the ground as the song turns mournful, then springs up again, an unmistakable echo of older fertility and rebirth ritual welcoming the summer. Though its documented record runs only to the early nineteenth century, the custom is widely believed to be far older, a survival of pre-Christian May celebration. Padstow guards it fiercely as its own, and the 'Obby 'Oss remains among the most atmospheric and genuinely living pieces of calendar folklore in the country.",
+      "detail": "Padstow's May Day begins at midnight on 30 April, when townspeople gather outside the Golden Lion Inn to sing the unaccompanied Night Song. In the morning two 'Obby 'Osses come out: the Old 'Oss from its stable at the Golden Lion, and the Blue Ribbon 'Oss from the Institute. Each is a broad oval frame hung with black oilskin, carried by a dancer hidden inside, with a small horse's head and a snapping jaw at the front. A Teaser dressed in white and waving a painted club leads each 'Oss, and behind them come accordions, drums and the Mayers, singing the Morning Song. Each procession takes most of the day to wind round the town, and only people whose families have lived in Padstow for at least two generations may take part. Children carry smaller 'colt' 'Osses of their own.\n\nAt intervals the song slows into a dirge and the 'Oss sinks down and lies flat in the street, then leaps up again as the chorus turns triumphant. The 'Osses try to catch young women under their skirts as they pass, and in the late afternoon and again at night the two meet and dance together at the maypole before going back to their stables. The town sings of the 'Oss's death as it goes in, and it is reborn the next May Eve.\n\nThe Blue Ribbon 'Oss is the younger of the two. Temperance campaigners backed it in the late nineteenth century as a sober alternative to the drinkers who followed the Old 'Oss, and after the First World War it became known as the Peace 'Oss. The custom as a whole is first mentioned in writing in 1803. A hobby horse appears earlier in the Cornish-language play Beunans Meriasek, written around 1504, but nothing ties it to Padstow. Francis Etherington brought the festival to wider notice in 1907, and in 1913 Thurstan Peter, reading it through James Frazer, argued that it was a pre-Christian fertility rite. That reading took hold in the town itself. When the historian Ronald Hutton visited in 1985, local people described the custom to him as an ancient pagan fertility rite, though no evidence takes it back further than the eighteenth century. Alan Lomax and Peter Kennedy filmed it in 1953 for Oss Oss Wee Oss, and the folklorist Doc Rowe has recorded it every year since 1963. The festival was cancelled in 2020 during the pandemic, and each May Day since the crowds still pack the harbour streets.",
       "origin_date": "1803",
       "earliest_record": "1803 is the earliest documented written mention of the Padstow festival specifically located; a hobby horse is separately mentioned in the Cornish-language play 'Beunans Meriasek' (c.1504), but this cannot be confirmed as referring to the same Padstow tradition",
       "period": "Early-19th-century Cornwall (earliest specific written record); the custom remained largely unknown outside Padstow until Francis Etherington's visit and account in 1907",
@@ -8909,8 +8930,8 @@
       "lng": -0.158,
       "category": "giant",
       "region": "Weston, Hertfordshire",
-      "summary": "A giant outlaw of Weston in Hertfordshire who robbed the rich to feed the poor like a giant Robin Hood, and at his execution shot a final arrow three miles to mark his own grave.",
-      "detail": "In Hertfordshire folklore Jack o' Legs was a giant, fourteen feet tall in some tellings, who lived in a cave in the woods near Weston and behaved like a giant Robin Hood, a famous archer who robbed wealthy travellers, especially the grasping bakers of Baldock, and shared the spoils with the poor of the district. At last the bakers caught him, blinded him, and condemned him to hang at Baldock.\n\nGranted a final request, Jack asked to shoot one last arrow and to be buried where it fell. He loosed it from the gallows and it flew three miles to land in the churchyard of Holy Trinity at Weston, where two stones set some fourteen feet apart are still pointed out as the head and foot of his grave. The legend was old by the sixteenth century. The poet John Skelton alluded to 'the gibbet of Baldock... made for Jack Leg' around 1521, and the antiquary Nathanael Salmon recorded the full tale in his History of Hertfordshire in 1728.",
+      "summary": "Blinded by the bakers he had robbed and led out to hang at Baldock, the giant archer of Weston asked for one last shot and was buried where his arrow fell, three miles away.",
+      "detail": "Jack o' Legs was a giant archer who lived in a cave in the woods at Weston, a few miles from the market town of Baldock in Hertfordshire. In a year of poor harvest the Baldock bakers pushed up the price of flour, and Jack took to waylaying them on the road to Graveley and carrying their sacks back to his neighbours in Weston. Some versions have him overturning the bakers' stalls in Baldock market as well. Like Robin Hood, he robbed the rich and fed the poor, and like Robin Hood he could draw a bow no other man could bend.\n\nThe bakers caught him in the end, put out his eyes and brought him to the gallows at Baldock. Granted a last request, Jack asked to be turned towards Weston and given his great bow, and said he should be buried wherever the arrow came down. It flew three miles and landed in the churchyard of Holy Trinity, Weston. Two stones about fourteen feet apart, near the church, are still pointed out as the head and foot of his grave.\n\nThe story was already familiar by the early sixteenth century. Around 1521 John Skelton, attacking Cardinal Wolsey in his poem Speak Parrot, mentioned a gibbet at Baldock made for 'Jack Leg', and Nathanael Salmon set down the full tale in his History of Hertfordshire in 1728. Since Baldock itself was only founded around 1148, by the Knights Templar, the legend cannot be older than the town, and one reading sees the greedy bakers as a sideswipe at the Templars, who held the land, mills and market there. The giant has left his name across the parish. The field where his cave stood is still called The Cave, Jack's Hill is the steep rise on the old Great North Road near Graveley, and a storyboard on Weston's village green tells the tale to anyone who stops to read it.",
       "source": "https://en.wikipedia.org/wiki/Jack_o%27_Legs",
       "date_added": "2026-06-14",
       "tags": [
@@ -10172,7 +10193,7 @@
       "lng": -3.5667,
       "category": "witch",
       "region": "Torryburn, Fife, Scotland",
-      "summary": "Accused of witchcraft and consorting with the Devil, she died in prison and was buried in a unique intertidal grave to stop her returning.",
+      "summary": "She died in custody before any trial, and Torryburn buried her below the tide line under a heavy slab. Three centuries later her skull is still missing.",
       "source": "https://en.wikipedia.org/wiki/Lilias_Adie",
       "tags": [
         "scotland",
@@ -10180,7 +10201,7 @@
         "coast",
         "curse"
       ],
-      "detail": "Lilias Adie (c.1640-1704) was an elderly woman from the small coastal village of Torryburn in Fife who, in 1704, was accused of witchcraft after a local woman blamed her for a sudden illness. Under pressure and likely sleep deprivation during interrogation, Adie confessed to a catalogue of charges typical of Scotland's witch panics, including attending a witches' sabbath and having sexual relations with the Devil, whom she described in vivid detail. She died in prison before she could be formally tried and executed, possibly by suicide or as a result of her confinement.\n\nBecause she died before sentencing, Adie could not be burned at the stake as convicted witches usually were, but the community still feared her. She was buried not in consecrated ground but on the foreshore at Torryburn, between the high and low tide marks, with a heavy stone slab placed over the grave. This reflected a widespread Scottish belief that running or tidal water would prevent a witch's spirit from rising to harm the living, making her grave the only known intertidal burial of an accused witch in Scotland.\n\nIn 2014, the historian Dr Louise Yeoman and archaeologist Douglas Speirs relocated the long-lost grave site using 19th-century records, rediscovering the slab and a fragment of an iron ring exactly where described. A memorial service was held at the site in 2019, 315 years after her death, as part of a wider movement to formally remember and pardon Scotland's accused witches.",
+      "detail": "Lilias Adie was an elderly woman from Torryburn, a village on the Fife shore of the Firth of Forth, who was accused of witchcraft in 1704, probably when she was over sixty. Her accuser, Jean Bizet, had warned neighbours to 'beware lest Lilias Adie come upon you and your child'. Adie was questioned by the parish minister, the Reverend Allan Logan, and held for more than a month before she confessed. In her confession the Devil had met her in a cornfield at sunset wearing a hat, had cold pale skin and hooves cloven like a cow's, made her renounce her baptism and lay with her, and later came to her house as a shadow. She admitted going to meetings of witches but would not name anyone else who was there, however often she was asked. She died in custody that year, possibly by her own hand, before her case was concluded and before any sentence was passed.\n\nBecause she had not been convicted she could not be burned, but Torryburn was still afraid of her. She was buried in a wooden box on the foreshore of Torryburn Bay, between the high and low tide marks, under a heavy sandstone slab, in keeping with the belief that the sea and the weight of the stone would keep a witch from rising. Hers is the only known grave of an accused witch in Scotland laid between the tides.\n\nThe slab did not protect her for long. In 1852 collectors of curiosities dug up her remains, and reported a coffin six and a half feet long and thighbones like those of a six-foot man. By 1875 the skull was in the private museum of the Dunfermline antiquarian Joseph Neil Paton; it was exhibited to the Fifeshire Medical Association in 1884, photographed in 1904, and later passed to the University of St Andrews museum. It was last seen on show at the Empire Exhibition in Glasgow in 1938 and has not been traced since. A walking stick cut from her coffin wood, carved 'Lilias Addie, 1704', was given to Pittencrieff House Museum in 1927. In 2014 the historian Louise Yeoman and Fife Council archaeologist Douglas Speirs used nineteenth-century records to find the slab again on the shore. Three years later a team at the University of Dundee built a digital reconstruction of her face from the old photographs. Fife Council appealed in 2019 for the missing remains so that she could be given a proper burial, and on 31 August that year, 315 years after her death, a wreath was laid at the grave as part of a memorial service in Torryburn.",
       "date_added": "2026-06-11",
       "origin_date": "1704",
       "earliest_record": "Contemporary presbytery/kirk session records of Torryburn parish document her interrogation and confession; the long-lost grave itself was relocated in 2014 by historian Dr Louise Yeoman and archaeologist Douglas Speirs using 19th-century antiquarian records",
@@ -12189,7 +12210,7 @@
       "lng": -1.1147,
       "category": "witch",
       "region": "Hillway, Isle of Wight, England",
-      "summary": "Reputed to be the last witch of the Isle of Wight, she lived at 'Witches Hatch' near Bembridge and cursed a tormentor with fatal bad luck.",
+      "summary": "Reputed to be the last witch of the Isle of Wight, she lived at 'Witches Hatch' near Bembridge and cursed a tormentor so that good fortune would kill her.",
       "source": "https://en.wikipedia.org/wiki/Molly_Downer",
       "tags": [
         "england",
@@ -12197,7 +12218,7 @@
         "curse",
         "drowning"
       ],
-      "detail": "Molly Downer is remembered as the last person on the Isle of Wight to be popularly branded a witch. She lived in the late 18th and early 19th centuries in a thatched cottage at Hillway, near Bembridge, a building still known locally as 'Witches Hatch'. Accounts of her background differ: some say she was the illegitimate daughter of a Niton clergyman, the Reverend Barwis, who left her a small inheritance; others connect her family to smuggling wealth.\n\nAs an unmarried woman living alone, Molly attracted the suspicion common to women in her position, and a local woman named Harriet took to taunting and harassing her. According to the legend, Molly cursed Harriet, declaring that any good fortune coming her way would kill her before she could enjoy it, and when Harriet later came into money, she reportedly died before she could claim it. One source gives a specific year for this resolution, Harriet's death in 1847, which would place at least part of the legend's action in the mid-19th century rather than the 18th. Villagers subjected Molly to traditional tests for witchcraft, including baking a 'witch cake' from her hair and blood to feed to a dog, and the notorious 'swimming' ordeal, in which the accused was thrown into water on the belief that a true witch would float.\n\nThe cottage itself reportedly dates to 1558, considerably older than Molly's own documented period, so its age should not be mistaken for evidence of how old her particular legend actually is. Molly's story has remained part of Isle of Wight folk memory, inspiring a 2023 community musical, 'The Molly Downer Musical', performed by the Tide Nor Time Players during the Ventnor Fringe.",
+      "detail": "Molly Downer is remembered as the last person on the Isle of Wight to be popularly branded a witch. She lived at Hillway, near Bembridge, in a thatched cottage still known locally as Witches Hatch, which is said to date from 1558, long before her time. Accounts of her background differ. One makes her the illegitimate daughter of the Reverend Barwis of Niton, who left her a small sum when he died; another says her family's money came from smuggling, and that she enticed customs men into her house so that she could drink at their expense.\n\nShe lived alone and kept to herself, and visitors came away talking of bottles of strange liquids and dolls stuck with pins. Villagers credited her with the evil eye and blamed her for sick animals, failed crops and illness, though many also went to her as a charmer to have minor ailments cured. A local woman named Harriet took to taunting and harassing her, and Molly cursed her in return, swearing that if good fortune ever came to Harriet, she would die before she could enjoy it. When money did come to Harriet, she died before she could spend it. One account dates this to 1847, while the story is also said to have appeared in print in 1844, so the chronology of the legend is unsettled. Another tale has her neighbours baking a 'witch cake' from her hair and blood and feeding it to a dog to test her powers.\n\nMolly was found dead by a woman who used to lend her books, and she was buried without rites in Brading churchyard. Her story was told as a ballad in Ballads of the Isle of Wight, and it has stayed in island memory since. Ventnor Brewery named an ale after her, and in 2023 the Tide Nor Time Players staged The Molly Downer Musical at the Ventnor Fringe.",
       "date_added": "2026-06-11",
       "sources": [
         "https://en.wikipedia.org/wiki/Molly_Downer",
@@ -13188,7 +13209,11 @@
       "period": "Medieval Iceland (composition); the narrative itself spans roughly three centuries of Orkney earldom history",
       "origin_type": "literary",
       "dating_confidence": "high",
-      "period_slug": "viking-age"
+      "period_slug": "viking-age",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Orkneyinga_saga",
+        "https://gutenberg.org/cache/epub/57723/pg57723-images.html"
+      ]
     },
     {
       "name": "Osmington White Horse",
@@ -13474,7 +13499,12 @@
       "period": "Jacobean England",
       "origin_type": "historical-event",
       "dating_confidence": "high",
-      "period_slug": "stuart-britain"
+      "period_slug": "stuart-britain",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pendle_witches",
+        "https://www.gutenberg.org/files/18253/18253-h/18253-h.htm",
+        "https://lancastercastle.com/history-heritage/lancashire-witch-trials"
+      ]
     },
     {
       "name": "Penhale Sands",
@@ -13579,7 +13609,12 @@
       "period": "High Medieval Ireland",
       "origin_type": "historical-event",
       "dating_confidence": "high",
-      "period_slug": "medieval-britain"
+      "period_slug": "medieval-britain",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Petronilla_de_Meath",
+        "https://archive.org/details/contemporarynarr00kyte",
+        "https://kilkennyheritage.ie/2024/12/kilkenny-witch-trials/"
+      ]
     },
     {
       "name": "Petticoat Loose",
@@ -17362,15 +17397,16 @@
       "lng": -5.926,
       "category": "ghost",
       "region": "Northern Ireland",
-      "summary": "A headless horseman carrying his own severed head, which glows like a lantern. Where the Dullahan stops and calls your name, you die. No lock or gate can bar his passage.",
+      "summary": "A headless rider carries his own head along the Irish night roads. Where he stops and calls a name, that person dies, and no lock or gate will keep him out.",
       "source": "https://en.wikipedia.org/wiki/Dullahan",
       "date_added": "2026-06-03",
       "tags": [
         "headless",
         "spectral",
-        "ireland"
+        "ireland",
+        "death-omen"
       ],
-      "detail": "The Dullahan rides the night roads of Ireland as a harbinger of death, a headless horseman carrying his own severed head, which he holds aloft or sets upon his saddle, a head with a hideous grinning face the colour and texture of mouldy cheese, and eyes that dart about ceaselessly, glowing with an unearthly light by which the rider sees his way, sometimes said to be used as a lantern. Few figures in Irish folklore are as feared. In many tellings he drives a black coach, the cóiste bodhar or 'death coach', drawn by black horses, its trappings made from grisly materials (a spine for a whip, human bones, a shroud-cloth).\n\nWhere the Dullahan halts his ride and calls out a name, the person named will die; for the calling of the name is itself the summons of death, and no door, lock or gate can bar the Dullahan's way, and all fly open before him. He is implacable and not to be watched: those who spy on his passage may be lashed blind by his bone whip or have a basin of blood flung over them, marking them as the next to die. Only one thing is said to give him pause: gold. A piece of gold, even a small one, will frighten the Dullahan away, the single weakness in an otherwise unstoppable terror.\n\nThe Dullahan belongs to the same family of death-omens as the banshee in Irish tradition, an embodiment of death come riding rather than wailing. Popularised in the 19th-century folklore collections, he has ridden on into modern imagination, and stands behind many a later headless-horseman tale.",
+      "detail": "The Dullahan is a headless rider of the Irish night roads, a harbinger of death who carries his own severed head, holding it up or setting it on the saddle before him. Later descriptions give the head a grin that stretches to its ears and eyes that dart about like flies, and say he holds it high to scan the countryside for those about to die. In many tellings he drives the cóiste bodhar, the 'deaf' or soundless coach, drawn by black horses and built from the dead: a spine for its axle, thighbones for spokes. W. B. Yeats explained that it was called deaf for its rumbling sound, while one Connemara informant told Robert Lynd in 1912 of a coach that passed as a silent shadow.\n\nWhere the Dullahan halts and calls a name, that person dies. No door, lock or gate holds against him. Those who watch him pass do so at their peril, and in one story a man who opens a door to look at the coach has a basin of blood flung in his face. Twentieth-century writers add a whip made from a human spine, and a popular claim that gold will drive him off, though neither has a clear root in the older collections.\n\nThe Dullahan first appears in full in Thomas Crofton Croker's Fairy Legends and Traditions of the South of Ireland (Part II, 1828), which gives him a chapter of four stories and a ballad, most of them set in north Cork. In 'Hanlon's Mill' Mick Noonan meets the black coach near Ballyduff and learns afterwards of Master Wrixon's death at Ballygibblin. 'The Headless Horseman' follows the rider from Castle Hyde near Fermoy to a glen beyond Ballyhooly. Croker took the name from the Irish dubh, 'dark', and noted the gloss 'a dark, sullen person'. Yeats carried the figure into his own collections of Irish fairy lore from 1888, and in Irish tradition the Dullahan rides alongside the banshee as a messenger of death.",
       "sources": [
         "https://en.wikipedia.org/wiki/Dullahan",
         "https://www.gutenberg.org/ebooks/39752",
@@ -17724,8 +17760,8 @@
       "lng": -3.91,
       "category": "ghost",
       "region": "Dartmoor, Devon",
-      "summary": "On a lonely stretch of Dartmoor road, a pair of disembodied hairy hands are said to seize the steering or handlebars of passing travellers and wrench them off the road to their doom.",
-      "detail": "The Hairy Hands haunt a stretch of the B3212 road across Dartmoor, between Postbridge and Two Bridges, where a run of crashes from around 1910 gave rise to one of the moor's most unsettling legends. The most notorious was fatal: in June 1921, E. H. Helby, medical officer at Dartmoor Prison, was thrown from his motorcycle and killed on the road, though his two children survived unharmed in the sidecar. The story broke nationally that October, when the journalist T. Gifford wrote it up for the Daily Mail under the headline 'Unseen Hands — Eerie Mystery of Devon Road,' turning a string of local accidents into a named legend: witnesses described a disembodied pair of large, muscular, hairy hands that would suddenly appear and grip the steering wheel or handlebars, forcing the vehicle off the road.\n\nReports multiplied through the 1920s (a caravan was said to be visited at night by the hands pressing against the window), and the local belief grew that some malevolent presence on that bleak crossing of the moor reached out for the unwary. The road was eventually re-cambered, and the crashes were doubtless owed to a genuinely dangerous bend, but the Hairy Hands have kept their grip on Dartmoor's imagination as a peculiarly modern haunting, a ghost of the motor age clinging to one of the loneliest roads in England.",
+      "summary": "On a lonely stretch of Dartmoor road, a pair of disembodied hairy hands are said to seize the steering or handlebars of passing travellers and wrench them off the road.",
+      "detail": "The Hairy Hands haunt a stretch of the B3212 across Dartmoor, between Postbridge and Two Bridges, close to the old Powder Mills and Cherrybrook Bridge. Cyclists, pony traps and early motorists had come to grief on this road for years before 1921, when a run of crashes turned it into a legend. In that year Dr Ernest Hasler Helby, medical officer at Dartmoor Prison, was killed when his motorcycle and sidecar went off the road near Archerton. Two young girls riding in the sidecar were thrown clear with minor injuries. Later tellings make them his own daughters, while earlier accounts say they were the children of a prison governor, and the reports even disagree over the month of the crash. His death was put down to a broken part of the motorcycle. That August a charabanc full of tourists swerved and mounted the bank, throwing out passengers and badly injuring one woman. The Western Morning News reported a broken spring.\n\nOn 14 October 1921 the Daily Mail ran an article by T. Gifford headed 'The Unseen Hands', setting these crashes beside the story of a young army officer, 'Captain M.', who said a pair of muscular, hairy hands had closed over his own and forced his motorcycle into the verge. A follow-up three days later named Helby and repeated Gifford's suggestion of an earth-bound spirit, though he admitted no murder was known at the spot. The Dartmoor writer Beatrice Chase wrote to the Western Morning News proposing magnetic currents in the rocks. Engineers were sent to repair the road, but the hands had already passed into Dartmoor lore.\n\nLater stories added to them. A woman sleeping in a caravan among the ruins of Powder Mills in the 1920s said she saw a hairy hand creeping up the window, and that it vanished when she made the sign of the cross. A young Exeter man died at Cherrybrook Bridge in 1947 after his motorcycle went out of control, and in 1962 a driver named Florence Warwick, stopped to read her map, reported huge hairy hands pressed against her windscreen. One local tale gives the hands an owner, a Powder Mills worker blown up by a spark from his hobnailed boots who left nothing behind but his hands. Written up as it was at the height of the spiritualist revival and of public alarm about motor traffic, the Hairy Hands became Dartmoor's ghost of the motor age, and drivers on the empty road past Archerton still tell it.",
       "source": "https://www.skeptic.org.uk/2022/07/the-hairy-hands-of-devon-how-a-tabloid-tale-spiraled-into-a-full-blown-urban-legend/",
       "date_added": "2026-06-14",
       "tags": [

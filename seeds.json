@@ -6411,10 +6411,10 @@
   },
   {
     "name": "Elder Mother",
-    "lat": 52.64,
-    "lng": -0.993,
+    "lat": 53.3,
+    "lng": 0.17,
     "category": "deity",
-    "region": "East Midlands",
+    "region": "Lincolnshire Marsh, England",
     "summary": "In Lincolnshire nobody cut elder without first asking the Old Girl for her wood. Take it without her leave, and she followed it into your house.",
     "source": "https://en.wikipedia.org/wiki/Sambucus#Folklore",
     "date_added": "2026-06-03",
@@ -6422,7 +6422,7 @@
       "forest",
       "norse",
       "england",
-      "east midlands"
+      "lincolnshire"
     ],
     "detail": "The Elder Mother is the spirit who lives in the elder tree (Sambucus nigra) and owns its wood. In Denmark she was the Hyldemoer, the elder-mother, or Hyldequinde, the elder-woman, and Thomas Keightley's Fairy Mythology (1828) recorded the Danish belief that anyone who built with elder without first asking her leave would be haunted or tormented by her. Danes also said that anyone who stood under an elder on Midsummer Eve would see the Elf-king and his host ride by, and an elder twig held in the mouth was thought to drive off evil spirits and ease toothache. In England she was known best in Lincolnshire, where she was called the Old Lady or the Old Girl, and the asking had a set form of words. Charlotte Burne's Handbook of Folklore gives it as 'Old girl, give me some of thy wood and I will give thee some of mine when I grow into a tree', a promise to repay the tree in kind after death.\n\nIn one Lincolnshire account a woman nursing a sick child explained that her husband had mended the cradle with a new rocker of elder wood without asking the Old Lady, who then pinched the baby black and blue. In Somerset a farmer found an elder-witch milking his cow and fired a silver bullet at her and missed, and in Northamptonshire a man cut an elder stick that bled, then met the village witch with a bandaged arm. Burning elder carried its own warning, and in some households it was said that putting elder on the fire would bring a death in the family before the year was out. Katharine Briggs gathered several of these accounts in An Encyclopedia of Fairies (1976).\n\nThe elder was also one of the most useful trees in the hedgerow. Its flowers and berries went into cordials and remedies for colds and fevers, elder twigs were carried against rheumatism, and crosses of elder were nailed to cowsheds and stables to keep evil out. A common belief held that lightning never struck an elder. Christian legend added that Judas hanged himself on one, and the tree turns up again in the Rollright Stones legend on the Oxfordshire-Warwickshire border, where the witch who turned a king and his knights to stone became an elder herself.",
     "earliest_record": "The clearest English record is R. M. Heanley's account of Lincolnshire Marshland belief, reprinted in Gutch and Peacock's County Folk-Lore vol. V, Lincolnshire (1908), with a version in Lincolnshire Notes and Queries vol. i. A woodcutter there would not cut living elder without asking the Old Gal's leave, and a mother blamed her baby's illness on a cradle rocker made of elder without the Old Lady's permission. Thomas Keightley's The Fairy Mythology (1828) records the Danish Hyldemoer",
@@ -20659,7 +20659,7 @@
     "lng": -3.05,
     "category": "fairy",
     "region": "Wirral, Merseyside",
-    "summary": "Poldies are the fairies of the Wirral woods and their business is keeping people out of them. Anyone who breaks a branch can expect an accident shortly afterwards, and children were sent home before dusk because dusk is when the poldies come out. They are never seen, and are known only by what happens to people who take liberties with the trees.",
+    "summary": "Poldies are the unseen fairies of the Wirral woods. Break a branch and an accident follows, and children were sent home before dusk, when the poldies come out.",
     "source": "https://www.oxfordreference.com/view/10.1093/oi/authority.20110803100334165",
     "date_added": "2026-09-01",
     "tags": [

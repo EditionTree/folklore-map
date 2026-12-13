@@ -13,7 +13,7 @@
   <url><loc>https://folklorefinder.uk/legends/category/witch</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/ghost</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/hero</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/category/fairy</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/category/fairy</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/beast</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/water</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/category/deity</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
@@ -28,7 +28,7 @@
   <url><loc>https://folklorefinder.uk/legends/region/isle-of-man</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/channel-islands</loc><lastmod>2026-08-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/cornwall</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/lincolnshire</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/lincolnshire</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/highland</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/yorkshire</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/gwynedd</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
@@ -44,7 +44,7 @@
   <url><loc>https://folklorefinder.uk/legends/region/devon</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/hampshire</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/shetland</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/merseyside</loc><lastmod>2026-09-17</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/merseyside</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/argyll</loc><lastmod>2026-09-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/suffolk</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/sussex</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
@@ -78,7 +78,7 @@
   <url><loc>https://folklorefinder.uk/legends/region/county-roscommon</loc><lastmod>2026-08-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/durham</loc><lastmod>2026-09-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/region/county-armagh</loc><lastmod>2026-09-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://folklorefinder.uk/legends/region/wirral</loc><lastmod>2026-09-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://folklorefinder.uk/legends/region/wirral</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/black-dogs</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/arthurian-britain</loc><lastmod>2026-09-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://folklorefinder.uk/legends/collection/arthurian-britain-2</loc><lastmod>2026-09-18</lastmod><priority>0.6</priority></url>
@@ -3063,7 +3063,7 @@
     <image:title>The high moorland bulk of Plynlimon rendered as a giant-like massif above dark Welsh river sources under heavy cloud</image:title>
     <image:caption>A visual interpretation of Plynlimon, father of rivers in Welsh legend</image:caption>
   </image:image></url>
-  <url><loc>https://folklorefinder.uk/legends/poldies</loc><lastmod>2026-09-01</lastmod><priority>0.6</priority>
+  <url><loc>https://folklorefinder.uk/legends/poldies</loc><lastmod>2026-12-13</lastmod><priority>0.6</priority>
   <image:image>
     <image:loc>https://folklorefinder.uk/legend-images/poldies-hero.jpg</image:loc>
     <image:title>A boy on a woodland path holding a snapped branch and looking back into the trees behind him</image:title>

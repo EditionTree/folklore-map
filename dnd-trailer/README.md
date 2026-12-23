@@ -25,8 +25,8 @@ The script can't recognise a secret written as ordinary text. Mark it `secret: t
 | `skills/trailer/` | full skill: story, Hyperframes, narration |
 | `skills/trailer-slim/` | single-file version for newer models, which `/trailer` switches to on its own |
 | `skills/trailer/scripts/prepare_source.mjs` | the spoiler filter |
-| `skills/trailer/assets/` | music and sound effects, all CC0 |
-| `scripts/` | generators for the bundled audio and the example art |
+| `skills/trailer/assets/` | music and sound effects; the default music needs a [credit](skills/trailer/assets/README.md) |
+| `scripts/` | tools that made the bundled audio and the example art |
 | `tests/` | `node --test tests/*.test.mjs` |
 
 `trailer/slim.md` and the filter script are duplicated into `trailer-slim/`. After changing either, copy it across; a test fails if they differ.

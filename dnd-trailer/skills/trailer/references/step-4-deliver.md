@@ -36,7 +36,7 @@ Fog and film grain make large files, and many chat apps reject anything over abo
 
 ## Invitation text
 
-Write `<output-dir>/invite.txt`, ready to paste into the group chat: the tagline or hook, the title and the date, then anything practical the GM wrote for players. Three lines at most.
+Write `<output-dir>/invite.txt`, ready to paste into the group chat: the tagline or hook, the title and the date, then anything practical the GM wrote for players. Three lines at most, plus the music credit if the track needs one.
 
 ## Output folder
 

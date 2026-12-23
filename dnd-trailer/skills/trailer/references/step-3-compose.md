@@ -35,7 +35,7 @@ Match an image that isn't the frame's shape by cropping to the focal point. If c
 
 **Transitions.** Cut on the bar. Use black between acts, and keep one bigger move for the threat.
 
-**The title.** Hold on black through the near-silence. Bring in the title on the hit, the date about a second and a half later, and hold both for at least three seconds.
+**The title.** Hold on black through the near-silence. Bring in the title on the hit, the date about a second and a half later, and hold both for at least three seconds. Add the music credit from [audio.md](audio.md) in small type at the bottom, if the track needs one.
 
 **Vertical.** Phone apps cover the top 13% and bottom 20% of the frame, and the right-hand 140 px of the lower half. Keep text out of those areas.
 

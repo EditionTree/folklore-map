@@ -54,7 +54,7 @@ Use the bundled track's sections (`<skill-dir>/assets/music/*.cues.json`). One b
 | Tagline, near-silent | 33–36 | 45–48 |
 | Title and date | 36–42 | 48–54 |
 
-A campaign session with nothing for "previously" uses the `one-shot` track. For any other `--duration`, or the GM's own `--music`, keep the same proportions, put the title on the track's biggest hit, and cut on its beats.
+A campaign session with nothing for "previously" uses the `one-shot` length. For any other `--duration`, or the GM's own `--music`, keep the same proportions, put the title on the track's biggest hit, and cut on its beats.
 
 Reading time is 0.5 s plus 0.3 s per word, counted from when the whole line is on screen. If a line doesn't fit its beat, shorten or split the line. Never shorten the hold.
 

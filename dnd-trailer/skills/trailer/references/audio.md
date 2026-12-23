@@ -2,12 +2,19 @@
 
 ## Bundled music
 
-| Track | Length | Shape |
+| Track in `assets/music/` | Length | Shape |
 |---|---|---|
-| `assets/music/one-shot.mp3` | 42 s | bell and drone, strings, ostinato and drums, brass, riser, near-silence, title hit |
-| `assets/music/campaign.mp3` | 54 s | the same, with a heartbeat recap at the start, a longer cast and a longer threat |
+| `magistar-one-shot.mp3` (default) | 42 s | choir, drums building, full orchestra, near-silence, title hit |
+| `magistar-campaign.mp3` (default) | 54 s | the same, with a quiet recap at the start and a longer cast and threat |
+| `one-shot.mp3`, `campaign.mp3` | 42 s, 54 s | synthesised drone, strings, drums and brass; darker, and needs no credit |
 
-80 BPM, D minor. The matching `.cues.json` has the sections, every beat, and `strongCues`: the hits worth landing a cut on. The `drop_to_silence` cue starts the tagline and `title_hit` lands the title.
+Both versions of a length share one cue sheet, `one-shot.cues.json` or `campaign.cues.json`: 80 BPM, with the sections, every beat, and `strongCues`, the hits worth landing a cut on. The `drop_to_silence` cue starts the tagline and `title_hit` lands the title.
+
+**Credit.** The Magistar tracks are CC BY 4.0, so the credit has to travel with the video. Put this in small type at the bottom of the title card, and at the end of `invite.txt`:
+
+> Music: "Magistar" by Kevin MacLeod (incompetech.com), CC BY 4.0, edited
+
+If the GM doesn't want a credit on screen, use the synthesised track.
 
 **The GM's own track (`--music`).** Copy it into the composition and run `npx hyperframes beats` to find its beats. Put the title on its biggest hit, using `data-media-start` to choose the excerpt, and make the near-silence before it by fading the track down. Tell the GM that sharing a copyrighted track in public can get the video muted.
 

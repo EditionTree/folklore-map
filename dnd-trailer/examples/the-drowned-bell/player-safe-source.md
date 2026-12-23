@@ -16,8 +16,6 @@ This is everything the trailer knows. If a line here would spoil the session, fi
 - **tone:** gothic sea dread
 - **images:** img-01
 
-> # Session 12
->
 > ## Premise
 >
 > Six nights running, a bell has tolled from beneath the harbour at Saltmere. Each morning the tide stands higher, and another house is empty. Wren Tallow will pay anyone brave enough to row out and silence it.
@@ -28,8 +26,6 @@ This is everything the trailer knows. If a line here would spoil the session, fi
 > - Wren Tallow with a lantern, waiting on the quay
 > - The Bellkeeper, seen only from behind
 >
-> ## Table notes
->
 > Bring dice and something warm to drink. We start at seven.
 
 ## Location: Saltmere
@@ -39,7 +35,7 @@ This is everything the trailer knows. If a line here would spoil the session, fi
 
 > Forty crooked houses, one stone quay, and a chapel whose bell was lost at sea a century ago.
 >
-> ## History
+> ### History
 >
 > The bell was being shipped home when the storm took it.
 
@@ -50,8 +46,6 @@ This is everything the trailer knows. If a line here would spoil the session, fi
 - **role:** ally
 
 > Wren keeps the harbour lamps at Saltmere. She has not slept since the first toll.
->
-> ## Look
 >
 > Oilskin coat, soot on her fingers, a lantern she never puts down.
 

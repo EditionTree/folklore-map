@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { prepare, parseNote, stripComments, stripGmSections, REDACTED } from '../skills/trailer/scripts/prepare_source.mjs';
+import { prepare, parseNote, stripComments, stripGmSections, keepPlayerSafe, REDACTED } from '../skills/trailer/scripts/prepare_source.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXAMPLE = path.join(ROOT, 'examples/vault/Sessions/Session 12.md');
@@ -23,15 +23,15 @@ function run(files, opts = {}) {
   const r = prepare(path.join(root, 'S.md'), opts);
   return { ...r, seen: JSON.stringify(r.source) };
 }
-const session = (body = '', props = 'featured: ["[[A]]"]') => `---\ntype: session\n${props}\n---\n${body}`;
-const npc = (body = '', props = '') => `---\ntype: npc\n${props}\n---\n${body}`;
+const session = (body = '', props = 'featured: ["[[A]]"]') => `---\ntype: session\n${props}\n---\n# Player Safe\n${body}`;
+const npc = (body = '', props = '') => `---\ntype: npc\n${props}\n---\n# Player Safe\n${body}`;
 
 test('example vault: nothing secret reaches any file or output the agent reads', () => {
   const out = path.join(tmp(), 'out');
   const r = spawnSync('node', [SCRIPT, EXAMPLE, '--out', out], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
   const seen = r.stdout + r.stderr + fs.readFileSync(path.join(out, 'player-safe-source.md'), 'utf8') + fs.readFileSync(path.join(out, 'player-safe-source.json'), 'utf8');
-  for (const leak of [/Thing Below/i, /Mawgrim/i, /sold the town/i, /paid the toll/i, /brother/i, /Tam Tallow/i, /true_identity/i, /crypt/i, /unwillingly/i, /seventh toll wakes/i, /gm-tide-map/i, /thing-below/i]) assert.doesNotMatch(seen, leak);
+  for (const leak of [/Thing Below/i, /Mawgrim/i, /sold the town/i, /paid the toll/i, /brother/i, /Tam Tallow/i, /true_identity/i, /crypt/i, /lying/i, /unwillingly/i, /seventh toll wakes/i, /gm-tide-map/i, /thing-below/i]) assert.doesNotMatch(seen, leak);
   for (const kept of [/Six nights running/, /Oilskin coat/, /when the storm took it/, /Bring dice/, /Saturday 16 January 2027/, /drowned man's coat/]) assert.match(seen, kept);
   assert.deepEqual(fs.readdirSync(path.join(out, 'images')).sort(), ['img-01.jpg', 'img-02.jpg']);
   const report = fs.readFileSync(path.join(out, 'gm-report.md'), 'utf8');
@@ -224,4 +224,63 @@ test('notes brought in from OneNote by Obsidian Importer', () => {
   assert.doesNotMatch(seen, /kindly priest|stranger|Voss/);
   assert.deepEqual(source.featured.map((n) => n.name), ['Dr. Ash', 'A']);
   assert.equal(source.images.length, 1);
+});
+
+test('text is hidden unless it is under a player-facing heading', () => {
+  const k = (s, session = false) => keepPlayerSafe(s, session).text;
+  assert.equal(k('LEAK\n## Player Safe\na\n### Sub\nb\n## Next\nLEAK'), 'a\n### Sub\nb');
+  for (const h of ['Player-safe', 'For players:', '**Player Safe**', 'For the Players']) assert.equal(k(`## ${h}\na`), 'a', h);
+  for (const h of ['Players', 'Not player safe', 'Player Safe?? check', 'Premise']) assert.equal(k(`## ${h}\nLEAK`), '', h);
+  assert.match(k('## Premise\na', true), /a/);
+  assert.equal(k('### Player Safe\na\n# Up\nLEAK'), 'a');
+  assert.equal(k('## Player Safe\na\nUp\n---\nLEAK'), 'a');
+  const r = run({ 'S.md': '---\ntype: session\nfeatured: ["[[A]]"]\n---\nLEAK ![[x.png]]', 'A.md': '---\ntype: npc\n---\nLEAK', 'x.png': 'x' });
+  assert.doesNotMatch(r.seen, /LEAK/);
+  assert.equal(r.images.length, 0);
+  assert.ok(r.source.warnings.some((w) => /ask the GM for a hook/.test(w)));
+  assert.ok(r.report.some((x) => /not under a player-facing heading/.test(x.what)));
+});
+
+const SETUP = path.join(ROOT, 'skills/trailer/scripts/setup_vault.mjs');
+const setup = (...args) => spawnSync('node', [SETUP, ...args], { encoding: 'utf8' });
+
+test('setup_vault new: makes a usable vault and never overwrites', () => {
+  const dir = path.join(tmp(), 'My Vault');
+  assert.equal(setup('new', dir).status, 0);
+  for (const [f, type] of [['Session', 'session'], ['NPC', 'npc'], ['Location', 'location'], ['Faction', 'faction']]) {
+    const { data, error } = parseNote(fs.readFileSync(path.join(dir, 'Templates', `${f}.md`), 'utf8'));
+    assert.equal(error, null);
+    assert.equal(data.type, type);
+  }
+  // A blank note made from each template goes through the filter.
+  fs.copyFileSync(path.join(dir, 'Templates/Session.md'), path.join(dir, 'Sessions/S1.md'));
+  assert.equal(prepare(path.join(dir, 'Sessions/S1.md')).source.session.title, 'S1');
+  fs.writeFileSync(path.join(dir, 'Templates/NPC.md'), 'mine');
+  assert.equal(setup('new', dir).status, 0);
+  assert.equal(fs.readFileSync(path.join(dir, 'Templates/NPC.md'), 'utf8'), 'mine');
+});
+
+test('setup_vault tag: previews first, only adds, and starts notes as secret', () => {
+  const dir = tmp();
+  const files = { 'a.md': 'Body\n', 'b.md': '---\ntags:\n  - x\nhook: Mine\nsecret: false\n---\nBody', 'c.md': '\uFEFF---\r\ncreated: 1\r\n---\r\nBody\r\n', 'd.md': '---\nnever closed', 'sub/e.md': 'E', 'f.txt': 'F' };
+  fs.mkdirSync(path.join(dir, 'sub'));
+  const read = (f) => fs.readFileSync(path.join(dir, f), 'utf8');
+  for (const [f, v] of Object.entries(files)) fs.writeFileSync(path.join(dir, f), v);
+  assert.match(setup('tag', dir, '--type', 'npc').stdout, /Nothing has been changed/);
+  for (const [f, v] of Object.entries(files)) assert.equal(read(f), v);
+  const r = setup('tag', dir, '--type', 'npc', '--write');
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stdout, /Skipped d\.md/);
+  assert.equal(read('d.md'), files['d.md']);
+  assert.equal(read('f.txt'), 'F');
+  for (const f of ['a.md', 'b.md', 'c.md', 'sub/e.md']) assert.equal(parseNote(read(f)).data.type, 'npc', f);
+  assert.equal(parseNote(read('a.md')).data.secret, 'true');
+  assert.ok(read('a.md').endsWith('---\nBody\n'));
+  const b = parseNote(read('b.md'));
+  assert.deepEqual([b.data.secret, b.data.hook, b.data.tags, b.body], ['false', 'Mine', ['x'], 'Body']);
+  assert.ok(read('c.md').startsWith('\uFEFF---\r\ncreated: 1\r\ntype: npc\r\n'));
+  const before = read('b.md');
+  setup('tag', dir, '--type', 'npc', '--write');
+  assert.equal(read('b.md'), before);
+  assert.equal(setup('tag', dir, '--type', 'dragon').status, 1);
 });

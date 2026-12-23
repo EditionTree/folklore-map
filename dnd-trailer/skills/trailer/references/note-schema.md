@@ -22,7 +22,17 @@ Properties go in the note's frontmatter. Only `type` is required, plus `type: se
 | `quote` | npc | a line of dialogue for the screen | none |
 | `role` | npc | `villain`, `ally` or `neutral`; sets the order only | neutral |
 
-## What gets hidden
+## What a trailer can see
+
+A note's text is **hidden by default**, on the assumption that it is written for the GM. The trailer sees only:
+
+- the properties above that hold words or images for the screen, such as `hook`, `quote`, `stakes`, `tagline` and `image`
+- text and images under a `## Player Safe` or `## For Players` heading, down to the next heading of the same or a higher level
+- in the session note, also `## Premise` and `## Trailer beats`
+
+A note with nothing but a `hook` is enough for a shot.
+
+## What gets hidden inside those sections
 
 - Notes marked secret, or whose properties can't be read.
 - Everything from a `## GM Only` heading to the next heading **of the same level**. A higher-level heading does not end it. "DM Only", "GM Notes", "Secrets", "Secrets and Clues" and "Spoilers" headings count too.
@@ -32,4 +42,4 @@ Properties go in the note's frontmatter. Only `type` is required, plus `type: se
 - Notes linked from the session but not featured, and any property not in the table above.
 - Links and image names that match more than one file. Write the folder in the link to fix it.
 
-**What it can't catch:** a secret written as ordinary text, with none of these marks. That is why the GM checks the source before rendering.
+**What it can't catch:** a secret written inside a player-facing section or property. That is why the GM checks the source before rendering.

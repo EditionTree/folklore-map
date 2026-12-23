@@ -19,6 +19,10 @@ If it exits with an error, pass the message on and stop. Don't work around it by
 
 The property names are in [note-schema.md](note-schema.md).
 
+If a character or place has no hook and no player-safe text, ask the GM for a one-line `hook`. Don't look in the note for one.
+
+To set up a new vault, or add properties to imported notes, see `setup_vault.mjs` in the same folder. It writes to the vault, so run it only when the GM asks.
+
 ## Read what came through
 
 Read `player-safe-source.md`, then look at every file in `images/`. For each image note the subject, where the focal point is, how large it is, and which way a slow move should travel. An image narrower than the frame can't be zoomed far without going soft.

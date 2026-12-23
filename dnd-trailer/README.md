@@ -16,15 +16,30 @@ Copy `skills/trailer` (and `skills/trailer-slim`, if you want it on its own) int
 
 A script reads the vault, and the model never does. It writes `player-safe-source.md`, and the trailer is made from that file alone. You check it before anything is rendered. What was held back is listed in `gm-report.md`, which the model is told not to open.
 
-The script can't recognise a secret written as ordinary text. Mark it `secret: true`, put it under `## GM Only`, or wrap it in `%% %%`. The full rules and all the properties are in [note-schema.md](skills/trailer/references/note-schema.md).
+Note text is hidden unless you put it under a `## Player Safe` heading or in a property meant for the screen, such as `hook`. A session's `## Premise` and `## Trailer beats` also count as player-facing. The full rules and all the properties are in [note-schema.md](skills/trailer/references/note-schema.md).
+
+## Set up a vault
+
+```bash
+node skills/trailer/scripts/setup_vault.mjs new "My Vault"
+```
+
+This makes folders and a template for each kind of note. It never overwrites a file.
 
 ## Coming from OneNote
 
 Use Obsidian's official [Importer](https://obsidian.md/help/import/onenote) plugin. It reads a signed-in Microsoft account, or `.onepkg` and `.one` files with no account. Then:
 
-1. Add properties to the notes a trailer will use. OneNote has none, so nothing is marked secret until you do it. Importer's template step can add a default such as `type: npc` to a whole section.
-2. Check long page titles, because imported titles have been [reported cut short](https://github.com/obsidianmd/obsidian-importer/issues/710). A secret note's name can only be redacted if the title is complete.
-3. Read `gm-report.md` on the first run, to see that your GM sections were recognised. OneNote heading styles import as headings. A line that is only bold, such as **GM Notes**, also counts, but it hides text only as far as the next real heading.
+1. Sort the imported notes into folders by kind, then add the properties to a whole folder at once. Without `--write` it only shows what would change.
+
+   ```bash
+   node skills/trailer/scripts/setup_vault.mjs tag "My Vault/NPCs" --type npc --write
+   ```
+
+   Characters, places and factions start as `secret: true`. Your text isn't touched.
+2. For each note you want in a trailer, set `secret` to `false` and fill in `hook`. Leave the rest alone.
+3. Check long page titles, because imported titles have been [reported cut short](https://github.com/obsidianmd/obsidian-importer/issues/710). A secret note's name can only be redacted if the title is complete.
+4. Read `gm-report.md` on the first run to see what was held back.
 
 ## Layout
 

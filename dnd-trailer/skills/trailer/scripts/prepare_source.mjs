@@ -15,7 +15,8 @@
  * Nothing about withheld material is printed to stdout or put in the
  * player-safe files, because the agent writing the trailer reads those.
  *
- * Rule of thumb throughout: when the markup is ambiguous, hide more.
+ * A note's text is hidden unless it is under a player-facing heading. Rule of
+ * thumb throughout: when the markup is ambiguous, hide more.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -213,6 +214,32 @@ export function stripGmSections(text) {
   return { text: kept.join('\n'), hidden, overrun: overrun.size > 0 };
 }
 
+/**
+ * Keep only text under a "Player Safe" heading, or in a session note also
+ * "Premise" and "Trailer beats". Everything else is presumed to be GM notes.
+ * Expects text that has been through stripGmSections.
+ */
+export function keepPlayerSafe(text, isSession) {
+  const kept = [];
+  const lines = text.split('\n');
+  let withheld = false;
+  let inside = 0; // level of the player-facing heading we are under; 0 = none
+  for (let i = 0; i < lines.length; i++) {
+    const atx = lines[i].match(/^(#{1,6})[\s\u00a0]+(.*)$/);
+    const setext = !atx && lines[i].trim() && /^ {0,3}(=+|-+)\s*$/.test(lines[i + 1] ?? '');
+    const level = atx ? atx[1].length : setext ? (lines[i + 1].trim()[0] === '=' ? 1 : 2) : 0;
+    if (level && inside && level <= inside) inside = 0;
+    if (atx && !inside) {
+      const title = plain(atx[2]).replace(/:$/, '');
+      if (/^(?:player safe|for (?:the )?players)$/i.test(title)) { inside = level; continue; }
+      if (isSession && /^(?:premise|trailer beats)$/i.test(title)) inside = level;
+    }
+    if (inside) kept.push(lines[i]);
+    else if (lines[i].trim() && !level) withheld = true;
+  }
+  return { text: kept.join('\n'), withheld };
+}
+
 // ---------------------------------------------------------------------- vault
 
 const norm = (s) => s.normalize('NFC').toLowerCase();
@@ -317,7 +344,9 @@ export function prepare(sessionPath, { vault, format } = {}) {
     if (note.safe === undefined) {
       const a = stripComments(note.body);
       const b = stripGmSections(a.text);
-      note.safe = b.text;
+      const c = keepPlayerSafe(b.text, typeOf(note) === 'session');
+      note.safe = c.text;
+      if (c.withheld) report.push({ note: note.name, what: 'text that is not under a player-facing heading' });
       for (const what of [...a.hidden, ...b.hidden]) report.push({ note: note.name, what });
       if (b.overrun) warnings.push('A GM Only section ran on past a higher-level heading and hid what followed; see gm-report.md.');
     }
@@ -458,7 +487,10 @@ export function prepare(sessionPath, { vault, format } = {}) {
 
   const cast = admitted.filter((n) => n !== previously || n === threat).map((n) => ({ ...describe(n, NOTE_FIELDS), isThreat: n === threat }));
   const previous = previously && previously !== threat ? describe(previously, ['title']) : null;
-  for (const n of [...cast]) if (!n.hook && n.type !== 'session') warnings.push(`"${n.name}" has no hook; write one using only its text below.`);
+  for (const n of cast) {
+    if (n.hook || n.type === 'session') continue;
+    warnings.push(n.text ? `"${n.name}" has no hook; write one using only its text below.` : `"${n.name}" has no hook and no player-safe text. Show its name and image only, and ask the GM for a hook.`);
+  }
 
   const source = { session: s, featured: cast, previously: previous, images: images.map(({ id, file, notes: from }) => ({ id, file, from })), warnings: [...new Set(warnings)] };
   return { source, report, images, root };

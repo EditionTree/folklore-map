@@ -7,6 +7,8 @@ secret: false
 true_identity: Wren's brother, Tam Tallow
 ---
 
+## Player Safe
+
 A tall figure in a drowned man's coat. It has been seen at low tide, always walking away from the shore.
 
 %%

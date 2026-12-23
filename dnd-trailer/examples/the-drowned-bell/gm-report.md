@@ -9,10 +9,11 @@ What the filter withheld while preparing "Session 12". Don't share this file wit
 
 ## Saltmere
 
-- text marked GM only outside a heading, up to the next heading
+- text marked for the GM outside a heading, up to the next heading
 
 ## Wren Tallow
 
+- text that is not under a player-facing heading
 - section "GM Only"
 
 ## The Bellkeeper

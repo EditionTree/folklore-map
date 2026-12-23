@@ -39,6 +39,6 @@ Wren sold the town to [[The Thing Below]] eleven years ago.
 
 The seventh toll wakes it. The Bellkeeper is trying to stop the ringing.
 
-## Table notes
+## For Players
 
 Bring dice and something warm to drink. We start at seven.

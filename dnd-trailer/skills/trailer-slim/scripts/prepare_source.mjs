@@ -54,6 +54,8 @@ function inlineList(raw) {
  */
 export function parseNote(text) {
   text = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  // Obsidian Importer escapes [[links]] that were typed by hand in OneNote.
+  text = text.replace(/\\\[\\\[([^\]\n]+?)\\\]\\\]/g, '[[$1]]');
   const lines = text.split('\n');
   const data = Object.create(null);
   if (lines[0].trimEnd() !== '---') return { data, body: text, error: null };
@@ -75,7 +77,7 @@ export function parseNote(text) {
     const block = [];
     while (i + 1 < end && (/^\s+\S/.test(lines[i + 1]) || /^-\s/.test(lines[i + 1]) || !lines[i + 1].trim())) block.push(lines[++i]);
     // `secret` buried inside a nested property still counts.
-    if (block.some((l) => /^\s*(?:-\s+)?["']?(?:trailer_)?secret["']?\s*:(?!\s*["']?false\b)/i.test(l))) set('secret', 'true');
+    if (block.some((l) => /^\s*(?:-\s+)?["']?secret["']?\s*:(?!\s*["']?false\b)/i.test(l))) set('secret', 'true');
     if (/^[|>][+-]?\d?$/.test(rest)) set(key, block.map((l) => l.trim()).filter(Boolean).join(' '));
     else if (!rest || rest.startsWith('#')) {
       const items = block.filter((l) => /^\s*-\s+/.test(l)).map((l) => scalar(l.replace(/^\s*-\s+/, '')));
@@ -86,24 +88,18 @@ export function parseNote(text) {
   return { data, body: lines.slice(end + 1).join('\n'), error: null };
 }
 
-/**
- * Whether the vault should use `type` or `trailer_type` is still an open
- * question, so accept both; the prefixed spelling wins when both are present.
- */
-const field = (data, name) => data[`trailer_${name}`] ?? data[name];
 const first = (v) => (Array.isArray(v) ? v[0] : v) ?? '';
 const list = (v) => (v === undefined || v === '' ? [] : [].concat(v).filter(Boolean));
 
 /** Why this note must not be used, or null. Anything but a clear "false" is secret. */
 export function secretReason({ data, error }, rawBody) {
   if (error) return error;
-  for (const key of ['secret', 'trailer_secret']) {
-    if (!(key in data)) continue;
-    const values = [].concat(data[key]);
-    if (values.some((v) => String(v).toLowerCase() !== 'false')) return `marked "${key}: ${values.join(', ')}"${values.join('') ? '' : ' (empty; set it to false or remove it)'}`;
+  if ('secret' in data) {
+    const values = [].concat(data.secret);
+    if (values.some((v) => String(v).toLowerCase() !== 'false')) return `marked "secret: ${values.join(', ')}"${values.join('') ? '' : ' (empty; set it to false or remove it)'}`;
   }
   // Dataview inline field in the body, e.g. "secret:: true" or "[secret:: true]".
-  if (/(?:^|[\s[(>*_-])(?:trailer_)?secret[*_]*::(?![*_ \t]*false\b)/im.test(rawBody)) return 'marked secret by an inline field';
+  if (/(?:^|[\s[(>*_-])secret[*_]*::(?![*_ \t]*false\b)/im.test(rawBody)) return 'marked secret by an inline field';
   return null;
 }
 
@@ -204,8 +200,10 @@ export function stripGmSections(text) {
       for (const o of open) if (level < o.level) overrun.add(`"${title.trim()}", because it follows "${o.title}" with no level ${o.level} heading in between`);
     }
     if (open.length) continue;
-    if (GM_MARK.test(line)) {
-      hidden.push('text marked GM only outside a heading, up to the next heading');
+    // "**GM Notes**" or a typed "## GM Notes" that the importer escaped.
+    const pseudo = /^[ \t>]*(?:\\?#{1,6}\s|(?:[*_]{2}|<u>|==).*(?:[*_]{2}|<\/u>|==):?\s*$)/.test(line) && isGmTitle(line.replace(/<\/?u>|\\/g, ''));
+    if (pseudo || GM_MARK.test(line)) {
+      hidden.push('text marked for the GM outside a heading, up to the next heading');
       open.push({ level: 0, title: 'GM only text' });
       continue;
     }
@@ -267,7 +265,7 @@ function* linksIn(text) {
     yield {
       raw: m[0], embed, target, external,
       isImage: IMAGE_EXT.has(ext),
-      isNote: !external && (wiki ? !IMAGE_EXT.has(ext) : ext === '.md'),
+      isNote: !external && (wiki ? !IMAGE_EXT.has(ext) : ext === '.md' || !/^\.[a-z0-9]{1,5}$/.test(ext)),
       display: (wiki ? m[3] || target.split('#')[0].split('/').pop().replace(/\.md$/i, '') : m[5]).trim(),
     };
   }
@@ -310,7 +308,7 @@ export function prepare(sessionPath, { vault, format } = {}) {
   const session = notes.get(sessionFile);
   if (session.error) throw new FatalError(`The session note's properties can't be read: ${session.error}.`);
   if (session.secret) throw new FatalError('The session note is marked secret, so there is nothing a trailer may show.');
-  const typeOf = (n) => String(first(field(n.data, 'type'))).toLowerCase();
+  const typeOf = (n) => String(first(n.data.type)).toLowerCase();
   if (typeOf(session) !== 'session') throw new FatalError('The session note needs "type: session" in its properties.');
   const blocked = (n) => list(n.data.trailer).some((v) => String(v).toLowerCase() !== 'true');
   if (blocked(session)) throw new FatalError('The session note has "trailer: false".');
@@ -348,7 +346,7 @@ export function prepare(sessionPath, { vault, format } = {}) {
     return note;
   };
 
-  let featured = list(field(session.data, 'featured'));
+  let featured = list(session.data.featured);
   const bodyLinks = [...linksIn(session.safe)].filter((l) => l.isNote && !l.embed);
   if (featured.length) {
     for (const v of featured) admit(v, 'featured');
@@ -362,10 +360,10 @@ export function prepare(sessionPath, { vault, format } = {}) {
       if (inside) for (const l of linksIn(line)) if (l.isNote && !l.embed) admit(l.target, 'the Premise and Trailer beats sections');
     }
   }
-  const threatValue = first(field(session.data, 'threat'));
+  const threatValue = first(session.data.threat);
   const threat = threatValue ? admit(threatValue, 'threat') : null;
   if (threatValue && !threat) warnings.push('The threat is withheld. Tease it without a name, a face or any guess at what it is.');
-  const prevValue = first(field(session.data, 'previously'));
+  const prevValue = first(session.data.previously);
   const previously = prevValue ? admit(prevValue, 'previously') : null;
   for (const l of bodyLinks) {
     const hits = resolve(noteFiles, l.target, true);
@@ -410,7 +408,7 @@ export function prepare(sessionPath, { vault, format } = {}) {
   // Images ------------------------------------------------------------------
   const images = [];
   const imageFor = (note) => {
-    const refs = list(field(note.data, 'image')).map((v) => ({ target: linkTarget(v), hero: true }))
+    const refs = list(note.data.image).map((v) => ({ target: linkTarget(v), hero: true }))
       .concat([...linksIn(note.safe)].filter((l) => l.embed && l.isImage).map((l) => ({ target: l.target, hero: false })));
     const ids = [];
     for (const { target, hero } of refs) {
@@ -437,10 +435,10 @@ export function prepare(sessionPath, { vault, format } = {}) {
     clean(note);
     const out = { name: publicText(note.name, note.name), type: typeOf(note) };
     for (const f of fields) {
-      const v = list(field(note.data, f)).join(' ');
+      const v = list(note.data[f]).join(' ');
       if (v) out[f] = publicText(v, note.name);
     }
-    const unknown = Object.keys(note.data).filter((k) => !KNOWN.has(k.replace(/^trailer_/, '')) && !KNOWN.has(k));
+    const unknown = Object.keys(note.data).filter((k) => !KNOWN.has(k));
     if (unknown.length) report.push({ note: note.name, what: `properties not passed on: ${unknown.join(', ')}` });
     out.images = imageFor(note);
     out.text = publicText(note.safe, note.name);

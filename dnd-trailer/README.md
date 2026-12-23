@@ -18,6 +18,14 @@ A script reads the vault, and the model never does. It writes `player-safe-sourc
 
 The script can't recognise a secret written as ordinary text. Mark it `secret: true`, put it under `## GM Only`, or wrap it in `%% %%`. The full rules and all the properties are in [note-schema.md](skills/trailer/references/note-schema.md).
 
+## Coming from OneNote
+
+Use Obsidian's official [Importer](https://obsidian.md/help/import/onenote) plugin. It reads a signed-in Microsoft account, or `.onepkg` and `.one` files with no account. Then:
+
+1. Add properties to the notes a trailer will use. OneNote has none, so nothing is marked secret until you do it. Importer's template step can add a default such as `type: npc` to a whole section.
+2. Check long page titles, because imported titles have been [reported cut short](https://github.com/obsidianmd/obsidian-importer/issues/710). A secret note's name can only be redacted if the title is complete.
+3. Read `gm-report.md` on the first run, to see that your GM sections were recognised. OneNote heading styles import as headings. A line that is only bold, such as **GM Notes**, also counts, but it hides text only as far as the next real heading.
+
 ## Layout
 
 | Path | What it is |

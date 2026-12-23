@@ -53,7 +53,7 @@ test('secret notes are skipped however "true" is written', () => {
     assert.equal(source.featured.length, 0, `secret: ${v}`);
     assert.doesNotMatch(seen, /LEAK/);
   }
-  for (const props of ['Secret: true', '"secret": true', 'secret: true\nsecret: false', 'meta:\n  secret: true', 'trailer_secret: true']) {
+  for (const props of ['Secret: true', '"secret": true', 'secret: true\nsecret: false', 'meta:\n  secret: true']) {
     assert.equal(run({ 'S.md': session(), 'A.md': npc('LEAK', props) }).source.featured.length, 0, props);
   }
   for (const line of ['secret:: true', '- [secret:: yes]', '**secret**:: true']) assert.equal(run({ 'S.md': session(), 'A.md': npc(line) }).source.featured.length, 0, line);
@@ -158,8 +158,8 @@ test('a secret threat is withheld without naming it', () => {
   assert.ok(source.warnings.some((w) => /threat is withheld/.test(w)));
 });
 
-test('prefixed fields, previously, status and format override', () => {
-  const { source } = run({ 'S.md': '---\ntype: operation\ntrailer_type: session\nstatus: active\ntrailer_status: played\nformat: oneshot\npreviously: "[[P]]"\n---\n', 'P.md': session('recap', '') }, { format: 'campaign' });
+test('previously, status and format override', () => {
+  const { source } = run({ 'S.md': '---\ntype: session\nstatus: played\nformat: oneshot\npreviously: "[[P]]"\n---\n', 'P.md': session('recap', '') }, { format: 'campaign' });
   assert.equal(source.session.format, 'campaign');
   assert.equal(source.session.status, 'played');
   assert.equal(source.previously.text, 'recap');
@@ -209,4 +209,19 @@ test('the timing table in the docs matches the bundled cue sheets', () => {
       assert.ok(row.split('|')[col].trim().startsWith(`${start}–${start + duration}`), `${track} ${beat}: ${row}`);
     }
   }
+});
+
+test('notes brought in from OneNote by Obsidian Importer', () => {
+  const g = (x) => stripGmSections(x).text;
+  // Bold text used as a heading, and hashes typed by hand (which it escapes).
+  for (const h of ['**GM Notes**', '**<u>GM Notes</u>**', '\\## GM Only', '\\## Secrets', '***DM Notes***:']) assert.equal(g(`a\n\n${h}\n\nLEAK\n\n# Next\nb`), 'a\n\n# Next\nb', h);
+  assert.match(g('**The GM Tower** is tall\nb'), /b/);
+  // It writes page links as [text](Page%20title), with no .md.
+  const { seen, source } = run({
+    'S.md': session('Meet [the kindly priest](Father%20Voss) and \\[\\[Father Voss|a stranger\\]\\].\n## Premise\n[her](Dr.%20Ash) and \\[\\[A\\]\\]', ''),
+    'Father Voss.md': npc('', 'secret: true'), 'Dr. Ash.md': npc('![](files/Dr.%20Ash%20image.png)'), 'A.md': npc(), 'files/Dr. Ash image.png': 'x',
+  });
+  assert.doesNotMatch(seen, /kindly priest|stranger|Voss/);
+  assert.deepEqual(source.featured.map((n) => n.name), ['Dr. Ash', 'A']);
+  assert.equal(source.images.length, 1);
 });

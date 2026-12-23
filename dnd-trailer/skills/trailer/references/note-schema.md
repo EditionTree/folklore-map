@@ -22,8 +22,6 @@ Properties go in the note's frontmatter. Only `type` is required, plus `type: se
 | `quote` | npc | a line of dialogue for the screen | none |
 | `role` | npc | `villain`, `ally` or `neutral`; sets the order only | neutral |
 
-Every property also works with a `trailer_` prefix, such as `trailer_type` or `trailer_status`. The prefixed one wins if both are present, so a vault that already uses `type` or `status` for something else doesn't need to change.
-
 ## What gets hidden
 
 - Notes marked secret, or whose properties can't be read.
